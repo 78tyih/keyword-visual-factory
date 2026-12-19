@@ -3,6 +3,8 @@
 50 张零文字概念视觉 + 50 条独立通电动效，全部 6 秒单次播放不循环。
 选题来自 Eagle 本地素材的跨批次词频代理，视觉与动效规格全部代码可复现。
 
+GitHub：https://github.com/78tyih/keyword-visual-factory
+
 主交付：
 
 - `site/index.html` — 单文件离线验收页，内置中文/英文与日间/夜间切换，支持 `?lang=en&theme=dark`
@@ -86,7 +88,21 @@
    `(axis, direction, layout, phase, span, marker_lane, marker_radius, marker_size)` 组合全唯一；
    `max_corr_pair` / `mean_corr` / `high_corr_pairs` 仍完整保留在 `data/power-verification.json` 里。
 
+4. `coverage_monotone` 只在 0–3.5s 路径传播窗口判定。3.55–5.35s 的 `nodes-hold` 事件会把
+   部分深蓝切回亮蓝作为终态，覆盖率自然回落，属设计内行为，由 `terminal_hold` 单独约束；
+   旧值存 `monotone_full_legacy_ref`。
+
 42「钱包」静态蓝占比 0.0009，低于 0.001 边界，显式记为 borderline accepted，**阈值未改**。
+
+**最终结果**：静态 49/50 严格通过（1 张 borderline）；成片层 **50/50 通过** ——
+通电覆盖率增长 0.816–0.993、路径外新增蓝上限 0.00088、终态逐帧差 0.000、
+50 个 spec 组合全唯一、传导轴 x/y/angle = 12/20/18、方向 forward/reverse = 25/25。
+1225 对热力图相关平均 0.052、最高 1.000（16 对 ≥0.90，作为已知局限完整披露在
+`data/power-verification.json` 的 `high_corr_pairs` 里，不作通过门槛）。
+
+Eagle 独立验收集合：「动态GIF · 推特高频词×量化Token算力视觉（50张）」
+`MXU2JW85H9ZU6`，51 项（50 张 GIF + 1 张同步总览），回读 51/51。
+Eagle 偏好 `alwaysPlayGIF=off`，需双击预览才播放，未擅自修改偏好。
 
 ## 五、复现
 
