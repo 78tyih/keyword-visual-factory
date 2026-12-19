@@ -1,0 +1,65 @@
+{
+  "spec": {
+    "width": 720,
+    "fps": 15,
+    "seconds": 6.0,
+    "frames": 90,
+    "loop": "none",
+    "method": "代码驱动，逐图独立 engine + 独有参数；非生成式真运动"
+  },
+  "count": 3,
+  "passed": 3,
+  "items": [
+    {
+      "id": "01",
+      "topic": "价差",
+      "recipe": "lane_particles-v1",
+      "engine": "lane_particles",
+      "variant": 1,
+      "blue_px": 1576,
+      "bytes": 1369908,
+      "frames": 90,
+      "size": [
+        720,
+        411
+      ],
+      "loop": null,
+      "total_sec": 6.0,
+      "ok": true
+    },
+    {
+      "id": "21",
+      "topic": "现金流",
+      "recipe": "card_level_fill-v3",
+      "engine": "card_level_fill",
+      "variant": 3,
+      "blue_px": 2801,
+      "bytes": 363796,
+      "frames": 90,
+      "size": [
+        720,
+        411
+      ],
+      "loop": null,
+      "total_sec": 6.0,
+      "ok": true
+    },
+    {
+      "id": "50",
+      "topic": "链上收益",
+      "recipe": "column_injection-v5",
+      "engine": "column_injection",
+      "variant": 5,
+      "blue_px": 2415,
+      "bytes": 570625,
+      "frames": 90,
+      "size": [
+        720,
+        411
+      ],
+      "loop": null,
+      "total_sec": 6.0,
+      "ok": true
+    }
+  ]
+}

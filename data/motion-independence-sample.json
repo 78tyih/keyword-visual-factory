@@ -1,0 +1,86 @@
+{
+  "thresholds": {
+    "cumulative_mean": 0.8,
+    "max_frame_diff": 0.08,
+    "motion_spread": 0.02,
+    "fl": 0.009,
+    "corr": 0.9
+  },
+  "baseline_note": "mean_frame_diff_ref 仅作参考；v3.5 全宽扫描线基线 0.845-0.883，v3.6 取消统一模板后改用累积幅度/瞬时峰值/变化范围三项判据",
+  "items": [
+    {
+      "id": "01",
+      "recipe": "lane_particles-v1",
+      "engine": "lane_particles",
+      "file": "motion/01价差.gif",
+      "frames": 90,
+      "mean_frame_diff_ref": 0.521,
+      "cumulative_mean": 4.973,
+      "max_frame_diff": 0.899,
+      "motion_spread": 0.3691,
+      "first_last_ratio": 0.1291,
+      "heatmap_raw_sum": 908.0,
+      "loop": null,
+      "bytes": 1369908,
+      "ok": true
+    },
+    {
+      "id": "21",
+      "recipe": "card_level_fill-v3",
+      "engine": "card_level_fill",
+      "file": "motion/21现金流.gif",
+      "frames": 90,
+      "mean_frame_diff_ref": 0.096,
+      "cumulative_mean": 1.179,
+      "max_frame_diff": 0.19,
+      "motion_spread": 0.0692,
+      "first_last_ratio": 0.0659,
+      "heatmap_raw_sum": 144.0,
+      "loop": null,
+      "bytes": 363796,
+      "ok": true
+    },
+    {
+      "id": "50",
+      "recipe": "column_injection-v5",
+      "engine": "column_injection",
+      "file": "motion/50链上收益.gif",
+      "frames": 90,
+      "mean_frame_diff_ref": 0.228,
+      "cumulative_mean": 3.454,
+      "max_frame_diff": 0.489,
+      "motion_spread": 0.219,
+      "first_last_ratio": 0.1925,
+      "heatmap_raw_sum": 395.0,
+      "loop": null,
+      "bytes": 570625,
+      "ok": true
+    }
+  ],
+  "pairs": [
+    {
+      "a": "01",
+      "b": "21",
+      "corr": 0.492
+    },
+    {
+      "a": "01",
+      "b": "50",
+      "corr": 0.301
+    },
+    {
+      "a": "21",
+      "b": "50",
+      "corr": 0.32
+    }
+  ],
+  "max_corr_pair": {
+    "a": "01",
+    "b": "21",
+    "corr": 0.492
+  },
+  "mean_corr": 0.371,
+  "all_motion_ok": true,
+  "independent": true,
+  "ok": true
+}

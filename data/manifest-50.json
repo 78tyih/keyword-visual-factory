@@ -1,0 +1,502 @@
+[
+  {
+    "id": "01",
+    "topic": "价差",
+    "en": "price spread",
+    "family": "量化 / 交易",
+    "freq": 6,
+    "batches": 4,
+    "composition": 1,
+    "file": "charts/01价差.png"
+  },
+  {
+    "id": "02",
+    "topic": "资金费率",
+    "en": "funding rate",
+    "family": "量化 / 交易",
+    "freq": 5,
+    "batches": 4,
+    "composition": 5,
+    "file": "charts/02资金费率.png"
+  },
+  {
+    "id": "03",
+    "topic": "验货",
+    "en": "hardware inspection",
+    "family": "算力 / 硬件",
+    "freq": 4,
+    "batches": 4,
+    "composition": 1,
+    "file": "charts/03验货.png"
+  },
+  {
+    "id": "04",
+    "topic": "确权",
+    "en": "title confirmation",
+    "family": "Token / 链上",
+    "freq": 4,
+    "batches": 3,
+    "composition": 2,
+    "file": "charts/04确权.png"
+  },
+  {
+    "id": "05",
+    "topic": "结算",
+    "en": "settlement",
+    "family": "Token / 链上",
+    "freq": 4,
+    "batches": 3,
+    "composition": 3,
+    "file": "charts/05结算.png"
+  },
+  {
+    "id": "06",
+    "topic": "AI吞电",
+    "en": "AI electricity demand",
+    "family": "算力 / 硬件",
+    "freq": 3,
+    "batches": 3,
+    "composition": 4,
+    "file": "charts/06AI吞电.png"
+  },
+  {
+    "id": "07",
+    "topic": "下注",
+    "en": "placing a bet",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 7,
+    "file": "charts/07下注.png"
+  },
+  {
+    "id": "08",
+    "topic": "信任资产",
+    "en": "trust as an asset",
+    "family": "资金 / 服务",
+    "freq": 3,
+    "batches": 3,
+    "composition": 2,
+    "file": "charts/08信任资产.png"
+  },
+  {
+    "id": "09",
+    "topic": "信息差",
+    "en": "information asymmetry",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 3,
+    "file": "charts/09信息差.png"
+  },
+  {
+    "id": "10",
+    "topic": "信息聚合",
+    "en": "information aggregation",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 7,
+    "file": "charts/10信息聚合.png"
+  },
+  {
+    "id": "11",
+    "topic": "出金",
+    "en": "withdrawal",
+    "family": "资金 / 服务",
+    "freq": 3,
+    "batches": 3,
+    "composition": 1,
+    "file": "charts/11出金.png"
+  },
+  {
+    "id": "12",
+    "topic": "卖服务",
+    "en": "selling a service",
+    "family": "资金 / 服务",
+    "freq": 3,
+    "batches": 3,
+    "composition": 2,
+    "file": "charts/12卖服务.png"
+  },
+  {
+    "id": "13",
+    "topic": "回撤",
+    "en": "drawdown",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 5,
+    "file": "charts/13回撤.png"
+  },
+  {
+    "id": "14",
+    "topic": "对冲双腿",
+    "en": "two-legged hedge",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 3,
+    "file": "charts/14对冲双腿.png"
+  },
+  {
+    "id": "15",
+    "topic": "居间费",
+    "en": "brokerage fee",
+    "family": "资金 / 服务",
+    "freq": 3,
+    "batches": 3,
+    "composition": 1,
+    "file": "charts/15居间费.png"
+  },
+  {
+    "id": "16",
+    "topic": "延迟套利",
+    "en": "latency arbitrage",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 2,
+    "file": "charts/16延迟套利.png"
+  },
+  {
+    "id": "17",
+    "topic": "强平",
+    "en": "forced liquidation",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 5,
+    "file": "charts/17强平.png"
+  },
+  {
+    "id": "18",
+    "topic": "托管",
+    "en": "custody",
+    "family": "Token / 链上",
+    "freq": 3,
+    "batches": 3,
+    "composition": 6,
+    "file": "charts/18托管.png"
+  },
+  {
+    "id": "19",
+    "topic": "早一步",
+    "en": "one step earlier",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 7,
+    "file": "charts/19早一步.png"
+  },
+  {
+    "id": "20",
+    "topic": "杠杆",
+    "en": "leverage",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 3,
+    "file": "charts/20杠杆.png"
+  },
+  {
+    "id": "21",
+    "topic": "现金流",
+    "en": "cash flow",
+    "family": "Token / 链上",
+    "freq": 3,
+    "batches": 3,
+    "composition": 4,
+    "file": "charts/21现金流.png"
+  },
+  {
+    "id": "22",
+    "topic": "策略失效",
+    "en": "strategy decay",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 8,
+    "file": "charts/22策略失效.png"
+  },
+  {
+    "id": "23",
+    "topic": "统计偏离",
+    "en": "statistical deviation",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 8,
+    "file": "charts/23统计偏离.png"
+  },
+  {
+    "id": "24",
+    "topic": "赔率",
+    "en": "odds",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 2,
+    "file": "charts/24赔率.png"
+  },
+  {
+    "id": "25",
+    "topic": "跨所价差",
+    "en": "cross-exchange spread",
+    "family": "量化 / 交易",
+    "freq": 3,
+    "batches": 3,
+    "composition": 3,
+    "file": "charts/25跨所价差.png"
+  },
+  {
+    "id": "26",
+    "topic": "验货盲区",
+    "en": "inspection blind spot",
+    "family": "算力 / 硬件",
+    "freq": 3,
+    "batches": 3,
+    "composition": 4,
+    "file": "charts/26验货盲区.png"
+  },
+  {
+    "id": "27",
+    "topic": "一致性",
+    "en": "consistency",
+    "family": "推特表达",
+    "freq": 4,
+    "batches": 2,
+    "composition": 5,
+    "file": "charts/27一致性.png"
+  },
+  {
+    "id": "28",
+    "topic": "信任",
+    "en": "trust scale",
+    "family": "推特表达",
+    "freq": 4,
+    "batches": 2,
+    "composition": 2,
+    "file": "charts/28信任.png"
+  },
+  {
+    "id": "29",
+    "topic": "女性主义",
+    "en": "feminism",
+    "family": "推特表达",
+    "freq": 4,
+    "batches": 2,
+    "composition": 3,
+    "file": "charts/29女性主义.png"
+  },
+  {
+    "id": "30",
+    "topic": "好奇心",
+    "en": "curiosity",
+    "family": "推特表达",
+    "freq": 4,
+    "batches": 2,
+    "composition": 7,
+    "file": "charts/30好奇心.png"
+  },
+  {
+    "id": "31",
+    "topic": "算力即权力",
+    "en": "compute is power",
+    "family": "算力 / 硬件",
+    "freq": 2,
+    "batches": 2,
+    "composition": 5,
+    "file": "charts/31算力即权力.png"
+  },
+  {
+    "id": "32",
+    "topic": "决策者",
+    "en": "decision maker",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 2,
+    "file": "charts/32决策者.png"
+  },
+  {
+    "id": "33",
+    "topic": "出口管制",
+    "en": "export control",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 1,
+    "file": "charts/33出口管制.png"
+  },
+  {
+    "id": "34",
+    "topic": "卡主",
+    "en": "GPU owner",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 8,
+    "file": "charts/34卡主.png"
+  },
+  {
+    "id": "35",
+    "topic": "批文",
+    "en": "approval document",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 6,
+    "file": "charts/35批文.png"
+  },
+  {
+    "id": "36",
+    "topic": "折旧",
+    "en": "depreciation",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 5,
+    "file": "charts/36折旧.png"
+  },
+  {
+    "id": "37",
+    "topic": "熟人价",
+    "en": "relationship price",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 8,
+    "file": "charts/37熟人价.png"
+  },
+  {
+    "id": "38",
+    "topic": "白手套",
+    "en": "white-glove intermediary",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 3,
+    "file": "charts/38白手套.png"
+  },
+  {
+    "id": "39",
+    "topic": "算力交割",
+    "en": "compute delivery",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 1,
+    "file": "charts/39算力交割.png"
+  },
+  {
+    "id": "40",
+    "topic": "算力租客",
+    "en": "compute tenant",
+    "family": "算力 / 硬件",
+    "freq": 1,
+    "batches": 1,
+    "composition": 4,
+    "file": "charts/40算力租客.png"
+  },
+  {
+    "id": "41",
+    "topic": "桥接",
+    "en": "bridging",
+    "family": "推特表达",
+    "freq": 4,
+    "batches": 2,
+    "composition": 7,
+    "file": "charts/41桥接.png"
+  },
+  {
+    "id": "42",
+    "topic": "钱包",
+    "en": "wallet",
+    "family": "Token / 链上",
+    "freq": 3,
+    "batches": 2,
+    "composition": 2,
+    "file": "charts/42钱包.png"
+  },
+  {
+    "id": "43",
+    "topic": "Gas费",
+    "en": "gas fee",
+    "family": "Token / 链上",
+    "freq": 2,
+    "batches": 2,
+    "composition": 1,
+    "file": "charts/43Gas费.png"
+  },
+  {
+    "id": "44",
+    "topic": "交易所热钱包",
+    "en": "exchange hot wallet",
+    "family": "Token / 链上",
+    "freq": 2,
+    "batches": 2,
+    "composition": 6,
+    "file": "charts/44交易所热钱包.png"
+  },
+  {
+    "id": "45",
+    "topic": "保证金",
+    "en": "margin",
+    "family": "量化 / 交易",
+    "freq": 2,
+    "batches": 2,
+    "composition": 5,
+    "file": "charts/45保证金.png"
+  },
+  {
+    "id": "46",
+    "topic": "模型优势",
+    "en": "model edge",
+    "family": "量化 / 交易",
+    "freq": 2,
+    "batches": 2,
+    "composition": 3,
+    "file": "charts/46模型优势.png"
+  },
+  {
+    "id": "47",
+    "topic": "稳定币",
+    "en": "stablecoin",
+    "family": "Token / 链上",
+    "freq": 2,
+    "batches": 2,
+    "composition": 3,
+    "file": "charts/47稳定币.png"
+  },
+  {
+    "id": "48",
+    "topic": "空投",
+    "en": "airdrop",
+    "family": "Token / 链上",
+    "freq": 2,
+    "batches": 2,
+    "composition": 8,
+    "file": "charts/48空投.png"
+  },
+  {
+    "id": "49",
+    "topic": "质押",
+    "en": "staking",
+    "family": "Token / 链上",
+    "freq": 2,
+    "batches": 2,
+    "composition": 6,
+    "file": "charts/49质押.png"
+  },
+  {
+    "id": "50",
+    "topic": "链上收益",
+    "en": "on-chain yield",
+    "family": "Token / 链上",
+    "freq": 2,
+    "batches": 2,
+    "composition": 2,
+    "file": "charts/50链上收益.png"
+  }
+]

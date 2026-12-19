@@ -1,0 +1,6032 @@
+[
+  {
+    "id": "01",
+    "topic": "价差",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "halves_x",
+    "phase": 0.0,
+    "span": 2.5,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.3,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 2.65
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "02",
+    "topic": "资金费率",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "halves_x",
+    "phase": 0.055,
+    "span": 2.82,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.025
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "03",
+    "topic": "验货",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "halves_y",
+    "phase": 0.11,
+    "span": 3.14,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.44,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.4000000000000004
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "04",
+    "topic": "确权",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_y",
+    "phase": 0.165,
+    "span": 3.46,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.3,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 3.775
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "05",
+    "topic": "结算",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "quadrants",
+    "phase": 0.22,
+    "span": 2.5,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 2.87
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "sub2",
+        "t0": 2.81,
+        "t1": 4.16
+      },
+      {
+        "path": "sub3",
+        "t0": 3.4299999999999997,
+        "t1": 4.779999999999999
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "06",
+    "topic": "AI吞电",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "quadrants",
+    "phase": 0.0,
+    "span": 2.82,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.44,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 2.9699999999999998
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "sub2",
+        "t0": 2.59,
+        "t1": 3.94
+      },
+      {
+        "path": "sub3",
+        "t0": 3.21,
+        "t1": 4.5600000000000005
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "07",
+    "topic": "下注",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "bands3",
+    "phase": 0.055,
+    "span": 3.14,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.3,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.345
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "sub2",
+        "t0": 2.645,
+        "t1": 3.995
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "08",
+    "topic": "信任资产",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "bands3",
+    "phase": 0.11,
+    "span": 3.46,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.38,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.7199999999999998
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "sub2",
+        "t0": 2.7,
+        "t1": 4.050000000000001
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "09",
+    "topic": "信息差",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "center_out",
+    "phase": 0.165,
+    "span": 2.5,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.44,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 2.815
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "10",
+    "topic": "信息聚合",
+    "axis": "x",
+    "direction": "reverse",
+    "layout": "center_out",
+    "phase": 0.22,
+    "span": 2.82,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.3,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 3.19
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "11",
+    "topic": "出金",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "halves_x",
+    "phase": 0.0,
+    "span": 3.14,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.38,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 3.29
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "12",
+    "topic": "卖服务",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_x",
+    "phase": 0.055,
+    "span": 3.46,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.44,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.665
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "13",
+    "topic": "回撤",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "halves_y",
+    "phase": 0.11,
+    "span": 2.5,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.3,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 2.76
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "14",
+    "topic": "对冲双腿",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "halves_y",
+    "phase": 0.165,
+    "span": 2.82,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.38,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 3.135
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "15",
+    "topic": "居间费",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "quadrants",
+    "phase": 0.22,
+    "span": 3.14,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.44,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 3.5100000000000002
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "sub2",
+        "t0": 2.81,
+        "t1": 4.16
+      },
+      {
+        "path": "sub3",
+        "t0": 3.4299999999999997,
+        "t1": 4.779999999999999
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "16",
+    "topic": "延迟套利",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "quadrants",
+    "phase": 0.0,
+    "span": 3.46,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.3,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 3.61
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "sub2",
+        "t0": 2.59,
+        "t1": 3.94
+      },
+      {
+        "path": "sub3",
+        "t0": 3.21,
+        "t1": 4.5600000000000005
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "17",
+    "topic": "强平",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "bands3",
+    "phase": 0.055,
+    "span": 2.5,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 2.705
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "sub2",
+        "t0": 2.645,
+        "t1": 3.995
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "18",
+    "topic": "托管",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "bands3",
+    "phase": 0.11,
+    "span": 2.82,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.44,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.08
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "sub2",
+        "t0": 2.7,
+        "t1": 4.050000000000001
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "19",
+    "topic": "早一步",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "center_out",
+    "phase": 0.165,
+    "span": 3.14,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.3,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 3.455
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "20",
+    "topic": "杠杆",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "center_out",
+    "phase": 0.22,
+    "span": 3.46,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 3.83
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "21",
+    "topic": "现金流",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "halves_x",
+    "phase": 0.0,
+    "span": 2.5,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.44,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 2.65
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "22",
+    "topic": "策略失效",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_x",
+    "phase": 0.055,
+    "span": 2.82,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.3,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.025
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "23",
+    "topic": "统计偏离",
+    "axis": "angle",
+    "direction": "forward",
+    "layout": "halves_y",
+    "phase": 0.11,
+    "span": 3.14,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.38,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.4000000000000004
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "24",
+    "topic": "赔率",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_y",
+    "phase": 0.165,
+    "span": 3.46,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.44,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 3.775
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "25",
+    "topic": "跨所价差",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "quadrants",
+    "phase": 0.22,
+    "span": 2.5,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.3,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 2.87
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "sub2",
+        "t0": 2.81,
+        "t1": 4.16
+      },
+      {
+        "path": "sub3",
+        "t0": 3.4299999999999997,
+        "t1": 4.779999999999999
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "26",
+    "topic": "验货盲区",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "quadrants",
+    "phase": 0.0,
+    "span": 2.82,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.38,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 2.9699999999999998
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "sub2",
+        "t0": 2.59,
+        "t1": 3.94
+      },
+      {
+        "path": "sub3",
+        "t0": 3.21,
+        "t1": 4.5600000000000005
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "27",
+    "topic": "一致性",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "bands3",
+    "phase": 0.055,
+    "span": 3.14,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.44,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.345
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "sub2",
+        "t0": 2.645,
+        "t1": 3.995
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "28",
+    "topic": "信任",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "bands3",
+    "phase": 0.11,
+    "span": 3.46,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.3,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.7199999999999998
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "sub2",
+        "t0": 2.7,
+        "t1": 4.050000000000001
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "29",
+    "topic": "女性主义",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "center_out",
+    "phase": 0.165,
+    "span": 2.5,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.38,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 2.815
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "30",
+    "topic": "好奇心",
+    "axis": "x",
+    "direction": "reverse",
+    "layout": "center_out",
+    "phase": 0.22,
+    "span": 2.82,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.44,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 3.19
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "31",
+    "topic": "算力即权力",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "halves_x",
+    "phase": 0.0,
+    "span": 3.14,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.3,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 3.29
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "32",
+    "topic": "决策者",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_x",
+    "phase": 0.055,
+    "span": 3.46,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.665
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "33",
+    "topic": "出口管制",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "halves_y",
+    "phase": 0.11,
+    "span": 2.5,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.44,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 2.76
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "34",
+    "topic": "卡主",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_y",
+    "phase": 0.165,
+    "span": 2.82,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.3,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 3.135
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "35",
+    "topic": "批文",
+    "axis": "angle",
+    "direction": "forward",
+    "layout": "quadrants",
+    "phase": 0.22,
+    "span": 3.14,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 3.5100000000000002
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "sub2",
+        "t0": 2.81,
+        "t1": 4.16
+      },
+      {
+        "path": "sub3",
+        "t0": 3.4299999999999997,
+        "t1": 4.779999999999999
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "36",
+    "topic": "折旧",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "quadrants",
+    "phase": 0.0,
+    "span": 3.46,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.44,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 3.61
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "sub2",
+        "t0": 2.59,
+        "t1": 3.94
+      },
+      {
+        "path": "sub3",
+        "t0": 3.21,
+        "t1": 4.5600000000000005
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "37",
+    "topic": "熟人价",
+    "axis": "angle",
+    "direction": "forward",
+    "layout": "bands3",
+    "phase": 0.055,
+    "span": 2.5,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.3,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 2.705
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "sub2",
+        "t0": 2.645,
+        "t1": 3.995
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "38",
+    "topic": "白手套",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "bands3",
+    "phase": 0.11,
+    "span": 2.82,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.38,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.08
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "sub2",
+        "t0": 2.7,
+        "t1": 4.050000000000001
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "39",
+    "topic": "算力交割",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "center_out",
+    "phase": 0.165,
+    "span": 3.14,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.44,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 3.455
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "40",
+    "topic": "算力租客",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "center_out",
+    "phase": 0.22,
+    "span": 3.46,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.3,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 3.83
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "41",
+    "topic": "桥接",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "halves_x",
+    "phase": 0.0,
+    "span": 2.5,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.38,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 2.65
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "42",
+    "topic": "钱包",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_x",
+    "phase": 0.055,
+    "span": 2.82,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.44,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.025
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "43",
+    "topic": "Gas费",
+    "axis": "x",
+    "direction": "forward",
+    "layout": "halves_y",
+    "phase": 0.11,
+    "span": 3.14,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.3,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "x",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "x",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "x",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.4000000000000004
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "44",
+    "topic": "交易所热钱包",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "halves_y",
+    "phase": 0.165,
+    "span": 3.46,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.38,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 3.775
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "45",
+    "topic": "保证金",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "quadrants",
+    "phase": 0.22,
+    "span": 2.5,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.44,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.055999999999999994,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 2.87
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "sub2",
+        "t0": 2.81,
+        "t1": 4.16
+      },
+      {
+        "path": "sub3",
+        "t0": 3.4299999999999997,
+        "t1": 4.779999999999999
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "46",
+    "topic": "模型优势",
+    "axis": "y",
+    "direction": "reverse",
+    "layout": "quadrants",
+    "phase": 0.0,
+    "span": 2.82,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.22,
+    "marker_radius": 0.3,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.02,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.5,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.04,
+          0.98,
+          0.5
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.5,
+          0.5,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub3": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.5,
+          0.5,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.15,
+        "t1": 2.9699999999999998
+      },
+      {
+        "path": "sub0",
+        "t0": 1.35,
+        "t1": 2.7
+      },
+      {
+        "path": "sub1",
+        "t0": 1.9700000000000002,
+        "t1": 3.3200000000000003
+      },
+      {
+        "path": "sub2",
+        "t0": 2.59,
+        "t1": 3.94
+      },
+      {
+        "path": "sub3",
+        "t0": 3.21,
+        "t1": 4.5600000000000005
+      },
+      {
+        "path": "nodes",
+        "t0": 3.55,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "47",
+    "topic": "稳定币",
+    "axis": "y",
+    "direction": "forward",
+    "layout": "bands3",
+    "phase": 0.055,
+    "span": 3.14,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.38,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.038,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "y",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "y",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "y",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.205,
+        "t1": 3.345
+      },
+      {
+        "path": "sub0",
+        "t0": 1.405,
+        "t1": 2.755
+      },
+      {
+        "path": "sub1",
+        "t0": 2.025,
+        "t1": 3.375
+      },
+      {
+        "path": "sub2",
+        "t0": 2.645,
+        "t1": 3.995
+      },
+      {
+        "path": "nodes",
+        "t0": 3.5719999999999996,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "48",
+    "topic": "空投",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "bands3",
+    "phase": 0.11,
+    "span": 3.46,
+    "stagger": 0.056,
+    "center": [
+      0.62,
+      0.58
+    ],
+    "marker_lane": 0.5,
+    "marker_radius": 0.44,
+    "marker_size": 3,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.35,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.35,
+          0.04,
+          0.67,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "sub2": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.67,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.62,
+          0.58
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.62,
+          0.58
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.26,
+        "t1": 3.7199999999999998
+      },
+      {
+        "path": "sub0",
+        "t0": 1.4600000000000002,
+        "t1": 2.8100000000000005
+      },
+      {
+        "path": "sub1",
+        "t0": 2.08,
+        "t1": 3.43
+      },
+      {
+        "path": "sub2",
+        "t0": 2.7,
+        "t1": 4.050000000000001
+      },
+      {
+        "path": "nodes",
+        "t0": 3.594,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "49",
+    "topic": "质押",
+    "axis": "angle",
+    "direction": "forward",
+    "layout": "center_out",
+    "phase": 0.165,
+    "span": 2.5,
+    "stagger": 0.02,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "marker_lane": 0.64,
+    "marker_radius": 0.3,
+    "marker_size": 5,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.5,
+          0.5
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.06,
+        "to": 0.94,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.315,
+        "t1": 2.815
+      },
+      {
+        "path": "sub0",
+        "t0": 1.5150000000000001,
+        "t1": 2.865
+      },
+      {
+        "path": "sub1",
+        "t0": 2.1350000000000002,
+        "t1": 3.4850000000000003
+      },
+      {
+        "path": "nodes",
+        "t0": 3.6159999999999997,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  },
+  {
+    "id": "50",
+    "topic": "链上收益",
+    "axis": "angle",
+    "direction": "reverse",
+    "layout": "center_out",
+    "phase": 0.22,
+    "span": 2.82,
+    "stagger": 0.038,
+    "center": [
+      0.38,
+      0.42
+    ],
+    "marker_lane": 0.78,
+    "marker_radius": 0.38,
+    "marker_size": 4,
+    "specs": {
+      "main": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0,
+        "stagger_from": 0.0,
+        "stagger_span": 1.0
+      },
+      "sub0": {
+        "axis": "angle",
+        "from": 0.9,
+        "to": 0.1,
+        "roi": [
+          0.02,
+          0.04,
+          0.98,
+          0.96
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "sub1": {
+        "axis": "angle",
+        "from": 0.1,
+        "to": 0.9,
+        "roi": [
+          0.28,
+          0.22,
+          0.72,
+          0.78
+        ],
+        "center": [
+          0.38,
+          0.42
+        ],
+        "line_stagger": 0.0
+      },
+      "nodes": {
+        "axis": "angle",
+        "from": 0.94,
+        "to": 0.06,
+        "roi": [
+          0.02,
+          0.02,
+          0.98,
+          0.98
+        ],
+        "mode": "hold",
+        "center": [
+          0.38,
+          0.42
+        ]
+      }
+    },
+    "events": [
+      {
+        "path": "main",
+        "t0": 0.37,
+        "t1": 3.19
+      },
+      {
+        "path": "sub0",
+        "t0": 1.57,
+        "t1": 2.92
+      },
+      {
+        "path": "sub1",
+        "t0": 2.19,
+        "t1": 3.54
+      },
+      {
+        "path": "nodes",
+        "t0": 3.638,
+        "t1": 5.35
+      }
+    ],
+    "freeze_at": 5.4
+  }
+]

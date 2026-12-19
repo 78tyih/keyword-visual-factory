@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "01",
+    "topic": "价差",
+    "en": "price spread",
+    "family": "量化 / 交易",
+    "composition": 1,
+    "src": "charts/01价差.png",
+    "out": "motion/01价差.gif",
+    "recipe": "lane_particles-v1",
+    "engine": "lane_particles",
+    "variant": 1,
+    "action": "多条平行通道上的蓝色节点沿既定路线接力汇聚",
+    "params": {
+      "lanes": 7,
+      "phases": [
+        0.0,
+        0.16,
+        0.31
+      ],
+      "dot_r": 8,
+      "converge_at": [
+        0.86,
+        0.44
+      ]
+    }
+  },
+  {
+    "id": "02",
+    "topic": "资金费率",
+    "en": "funding rate",
+    "family": "量化 / 交易",
+    "composition": 5,
+    "src": "charts/02资金费率.png",
+    "out": "motion/02资金费率.gif",
+    "recipe": "band_draw-v1",
+    "engine": "band_draw",
+    "variant": 1,
+    "action": "水平条带从上到下逐段描绘，末端触发圆环读数",
+    "params": {
+      "bands": 4,
+      "band_delay": 0.16,
+      "donut_center": [
+        0.68,
+        0.83
+      ],
+      "donut_r": 0.042
+    }
+  },
+  {
+    "id": "03",
+    "topic": "验货",
+    "en": "hardware inspection",
+    "family": "算力 / 硬件",
+    "composition": 1,
+    "src": "charts/03验货.png",
+    "out": "motion/03验货.gif",
+    "recipe": "segment_relay-v1",
+    "engine": "segment_relay",
+    "variant": 1,
+    "action": "横向分段逐段通电，图标按段序依次点亮",
+    "params": {
+      "segments": 6,
+      "icons": 7,
+      "icon_origin": [
+        0.74,
+        0.4
+      ]
+    }
+  },
+  {
+    "id": "04",
+    "topic": "确权",
+    "en": "title confirmation",
+    "family": "Token / 链上",
+    "composition": 2,
+    "src": "charts/04确权.png",
+    "out": "motion/04确权.gif",
+    "recipe": "radial_wave-v1",
+    "engine": "radial_wave",
+    "variant": 1,
+    "action": "以画面节点为源的上下两组径向波前扩散",
+    "params": {
+      "center_top": [
+        0.5,
+        0.3
+      ],
+      "center_bottom": [
+        0.54,
+        0.76
+      ],
+      "lower_delay": 0.28,
+      "wave_width": 0.09
+    }
+  },
+  {
+    "id": "05",
+    "topic": "结算",
+    "en": "settlement",
+    "family": "Token / 链上",
+    "composition": 3,
+    "src": "charts/05结算.png",
+    "out": "motion/05结算.gif",
+    "recipe": "three_column_cascade-v1",
+    "engine": "three_column_cascade",
+    "variant": 1,
+    "action": "三列分区按不同延迟级联填充",
+    "params": {
+      "columns": [
+        [
+          0.13,
+          0.36
+        ],
+        [
+          0.4,
+          0.63
+        ],
+        [
+          0.67,
+          0.9
+        ]
+      ],
+      "delays": [
+        0.0,
+        0.2,
+        0.4
+      ]
+    }
+  },
+  {
+    "id": "06",
+    "topic": "AI吞电",
+    "en": "AI electricity demand",
+    "family": "算力 / 硬件",
+    "composition": 4,
+    "src": "charts/06AI吞电.png",
+    "out": "motion/06AI吞电.gif",
+    "recipe": "column_injection-v1",
+    "engine": "column_injection",
+    "variant": 1,
+    "action": "竖向管路按错位时差逐根注入并推高指示器",
+    "params": {
+      "pipes": 6,
+      "stagger": 0.1,
+      "indicators": 8
+    }
+  },
+  {
+    "id": "07",
+    "topic": "下注",
+    "en": "placing a bet",
+    "family": "量化 / 交易",
+    "composition": 7,
+    "src": "charts/07下注.png",
+    "out": "motion/07下注.gif",
+    "recipe": "bezier_relay-v1",
+    "engine": "bezier_relay",
+    "variant": 1,
+    "action": "弧线路径上逐条发出蓝色信标并在终点触发环形响应",
+    "params": {
+      "arcs": 4,
+      "stagger": 0.18,
+      "dot_r": 8,
+      "globe": [
+        0.82,
+        0.68
+      ],
+      "ring_max_r": 0.12
+    }
+  },
+  {
+    "id": "08",
+    "topic": "信任资产",
+    "en": "trust as an asset",
+    "family": "资金 / 服务",
+    "composition": 2,
+    "src": "charts/08信任资产.png",
+    "out": "motion/08信任资产.gif",
+    "recipe": "concentric_rings-v1",
+    "engine": "concentric_rings",
+    "variant": 1,
+    "action": "同心环按延迟依次扩张并联动四周卡片角标",
+    "params": {
+      "center": [
+        0.5,
+        0.5
+      ],
+      "rings": 3,
+      "ring_delay": 0.22,
+      "card_corners": 6
+    }
+  },
+  {
+    "id": "09",
+    "topic": "信息差",
+    "en": "information asymmetry",
+    "family": "量化 / 交易",
+    "composition": 3,
+    "src": "charts/09信息差.png",
+    "out": "motion/09信息差.gif",
+    "recipe": "card_level_fill-v1",
+    "engine": "card_level_fill",
+    "variant": 1,
+    "action": "并排卡片内的液位按 staggering 逐格抬升",
+    "params": {
+      "cards": 6,
+      "card_top": 0.36,
+      "card_bottom": 0.71,
+      "card_x": [
+        0.12,
+        0.89
+      ],
+      "stagger": 0.11
+    }
+  },
+  {
+    "id": "10",
+    "topic": "信息聚合",
+    "en": "information aggregation",
+    "family": "量化 / 交易",
+    "composition": 7,
+    "src": "charts/10信息聚合.png",
+    "out": "motion/10信息聚合.gif",
+    "recipe": "segment_relay-v2",
+    "engine": "segment_relay",
+    "variant": 2,
+    "action": "横向分段逐段通电，图标按段序依次点亮",
+    "params": {
+      "segments": 9,
+      "icons": 10,
+      "icon_origin": [
+        0.2,
+        0.62
+      ]
+    }
+  },
+  {
+    "id": "11",
+    "topic": "出金",
+    "en": "withdrawal",
+    "family": "资金 / 服务",
+    "composition": 1,
+    "src": "charts/11出金.png",
+    "out": "motion/11出金.gif",
+    "recipe": "band_draw-v2",
+    "engine": "band_draw",
+    "variant": 2,
+    "action": "水平条带从上到下逐段描绘，末端触发圆环读数",
+    "params": {
+      "bands": 7,
+      "band_delay": 0.09,
+      "donut_center": [
+        0.22,
+        0.2
+      ],
+      "donut_r": 0.03
+    }
+  },
+  {
+    "id": "12",
+    "topic": "卖服务",
+    "en": "selling a service",
+    "family": "资金 / 服务",
+    "composition": 2,
+    "src": "charts/12卖服务.png",
+    "out": "motion/12卖服务.gif",
+    "recipe": "bezier_relay-v2",
+    "engine": "bezier_relay",
+    "variant": 2,
+    "action": "弧线路径上逐条发出蓝色信标并在终点触发环形响应",
+    "params": {
+      "arcs": 6,
+      "stagger": 0.11,
+      "dot_r": 7,
+      "globe": [
+        0.18,
+        0.34
+      ],
+      "ring_max_r": 0.16
+    }
+  },
+  {
+    "id": "13",
+    "topic": "回撤",
+    "en": "drawdown",
+    "family": "量化 / 交易",
+    "composition": 5,
+    "src": "charts/13回撤.png",
+    "out": "motion/13回撤.gif",
+    "recipe": "three_column_cascade-v2",
+    "engine": "three_column_cascade",
+    "variant": 2,
+    "action": "三列分区按不同延迟级联填充",
+    "params": {
+      "columns": [
+        [
+          0.1,
+          0.3
+        ],
+        [
+          0.36,
+          0.56
+        ],
+        [
+          0.62,
+          0.82
+        ]
+      ],
+      "delays": [
+        0.4,
+        0.2,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "14",
+    "topic": "对冲双腿",
+    "en": "two-legged hedge",
+    "family": "量化 / 交易",
+    "composition": 3,
+    "src": "charts/14对冲双腿.png",
+    "out": "motion/14对冲双腿.gif",
+    "recipe": "card_level_fill-v2",
+    "engine": "card_level_fill",
+    "variant": 2,
+    "action": "并排卡片内的液位按 staggering 逐格抬升",
+    "params": {
+      "cards": 9,
+      "card_top": 0.28,
+      "card_bottom": 0.8,
+      "card_x": [
+        0.08,
+        0.92
+      ],
+      "stagger": 0.07
+    }
+  },
+  {
+    "id": "15",
+    "topic": "居间费",
+    "en": "brokerage fee",
+    "family": "资金 / 服务",
+    "composition": 1,
+    "src": "charts/15居间费.png",
+    "out": "motion/15居间费.gif",
+    "recipe": "lane_particles-v2",
+    "engine": "lane_particles",
+    "variant": 2,
+    "action": "多条平行通道上的蓝色节点沿既定路线接力汇聚",
+    "params": {
+      "lanes": 11,
+      "phases": [
+        0.0,
+        0.09,
+        0.19
+      ],
+      "dot_r": 7,
+      "converge_at": [
+        0.14,
+        0.6
+      ]
+    }
+  },
+  {
+    "id": "16",
+    "topic": "延迟套利",
+    "en": "latency arbitrage",
+    "family": "量化 / 交易",
+    "composition": 2,
+    "src": "charts/16延迟套利.png",
+    "out": "motion/16延迟套利.gif",
+    "recipe": "radial_wave-v2",
+    "engine": "radial_wave",
+    "variant": 2,
+    "action": "以画面节点为源的上下两组径向波前扩散",
+    "params": {
+      "center_top": [
+        0.28,
+        0.42
+      ],
+      "center_bottom": [
+        0.76,
+        0.58
+      ],
+      "lower_delay": 0.12,
+      "wave_width": 0.06
+    }
+  },
+  {
+    "id": "17",
+    "topic": "强平",
+    "en": "forced liquidation",
+    "family": "量化 / 交易",
+    "composition": 5,
+    "src": "charts/17强平.png",
+    "out": "motion/17强平.gif",
+    "recipe": "lane_particles-v3",
+    "engine": "lane_particles",
+    "variant": 3,
+    "action": "多条平行通道上的蓝色节点沿既定路线接力汇聚",
+    "params": {
+      "lanes": 5,
+      "phases": [
+        0.0,
+        0.22,
+        0.44
+      ],
+      "dot_r": 11,
+      "converge_at": [
+        0.5,
+        0.24
+      ]
+    }
+  },
+  {
+    "id": "18",
+    "topic": "托管",
+    "en": "custody",
+    "family": "Token / 链上",
+    "composition": 6,
+    "src": "charts/18托管.png",
+    "out": "motion/18托管.gif",
+    "recipe": "closed_loop_relay-v1",
+    "engine": "closed_loop_relay",
+    "variant": 1,
+    "action": "闭环周游的蓝色信标经过齿轮与箭头节点",
+    "params": {
+      "loop_box": [
+        0.07,
+        0.12,
+        0.93,
+        0.9
+      ],
+      "corner_r": 0.07,
+      "gear": [
+        0.5,
+        0.49
+      ],
+      "arrows": [
+        [
+          0.36,
+          0.5
+        ],
+        [
+          0.65,
+          0.5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "19",
+    "topic": "早一步",
+    "en": "one step earlier",
+    "family": "量化 / 交易",
+    "composition": 7,
+    "src": "charts/19早一步.png",
+    "out": "motion/19早一步.gif",
+    "recipe": "column_injection-v2",
+    "engine": "column_injection",
+    "variant": 2,
+    "action": "竖向管路按错位时差逐根注入并推高指示器",
+    "params": {
+      "pipes": 9,
+      "stagger": 0.06,
+      "indicators": 12
+    }
+  },
+  {
+    "id": "20",
+    "topic": "杠杆",
+    "en": "leverage",
+    "family": "量化 / 交易",
+    "composition": 3,
+    "src": "charts/20杠杆.png",
+    "out": "motion/20杠杆.gif",
+    "recipe": "three_column_cascade-v3",
+    "engine": "three_column_cascade",
+    "variant": 3,
+    "action": "三列分区按不同延迟级联填充",
+    "params": {
+      "columns": [
+        [
+          0.18,
+          0.44
+        ],
+        [
+          0.48,
+          0.72
+        ],
+        [
+          0.76,
+          0.94
+        ]
+      ],
+      "delays": [
+        0.12,
+        0.0,
+        0.3
+      ]
+    }
+  },
+  {
+    "id": "21",
+    "topic": "现金流",
+    "en": "cash flow",
+    "family": "Token / 链上",
+    "composition": 4,
+    "src": "charts/21现金流.png",
+    "out": "motion/21现金流.gif",
+    "recipe": "card_level_fill-v3",
+    "engine": "card_level_fill",
+    "variant": 3,
+    "action": "并排卡片内的液位按 staggering 逐格抬升",
+    "params": {
+      "cards": 4,
+      "card_top": 0.42,
+      "card_bottom": 0.64,
+      "card_x": [
+        0.22,
+        0.78
+      ],
+      "stagger": 0.2
+    }
+  },
+  {
+    "id": "22",
+    "topic": "策略失效",
+    "en": "strategy decay",
+    "family": "量化 / 交易",
+    "composition": 8,
+    "src": "charts/22策略失效.png",
+    "out": "motion/22策略失效.gif",
+    "recipe": "closed_loop_relay-v2",
+    "engine": "closed_loop_relay",
+    "variant": 2,
+    "action": "闭环周游的蓝色信标经过齿轮与箭头节点",
+    "params": {
+      "loop_box": [
+        0.16,
+        0.2,
+        0.84,
+        0.8
+      ],
+      "corner_r": 0.12,
+      "gear": [
+        0.36,
+        0.42
+      ],
+      "arrows": [
+        [
+          0.24,
+          0.62
+        ],
+        [
+          0.74,
+          0.38
+        ]
+      ]
+    }
+  },
+  {
+    "id": "23",
+    "topic": "统计偏离",
+    "en": "statistical deviation",
+    "family": "量化 / 交易",
+    "composition": 8,
+    "src": "charts/23统计偏离.png",
+    "out": "motion/23统计偏离.gif",
+    "recipe": "closed_loop_relay-v3",
+    "engine": "closed_loop_relay",
+    "variant": 3,
+    "action": "闭环周游的蓝色信标经过齿轮与箭头节点",
+    "params": {
+      "loop_box": [
+        0.04,
+        0.06,
+        0.96,
+        0.94
+      ],
+      "corner_r": 0.04,
+      "gear": [
+        0.64,
+        0.58
+      ],
+      "arrows": [
+        [
+          0.5,
+          0.2
+        ],
+        [
+          0.5,
+          0.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "24",
+    "topic": "赔率",
+    "en": "odds",
+    "family": "量化 / 交易",
+    "composition": 2,
+    "src": "charts/24赔率.png",
+    "out": "motion/24赔率.gif",
+    "recipe": "concentric_rings-v2",
+    "engine": "concentric_rings",
+    "variant": 2,
+    "action": "同心环按延迟依次扩张并联动四周卡片角标",
+    "params": {
+      "center": [
+        0.32,
+        0.44
+      ],
+      "rings": 5,
+      "ring_delay": 0.12,
+      "card_corners": 9
+    }
+  },
+  {
+    "id": "25",
+    "topic": "跨所价差",
+    "en": "cross-exchange spread",
+    "family": "量化 / 交易",
+    "composition": 3,
+    "src": "charts/25跨所价差.png",
+    "out": "motion/25跨所价差.gif",
+    "recipe": "band_draw-v3",
+    "engine": "band_draw",
+    "variant": 3,
+    "action": "水平条带从上到下逐段描绘，末端触发圆环读数",
+    "params": {
+      "bands": 3,
+      "band_delay": 0.26,
+      "donut_center": [
+        0.5,
+        0.5
+      ],
+      "donut_r": 0.055
+    }
+  },
+  {
+    "id": "26",
+    "topic": "验货盲区",
+    "en": "inspection blind spot",
+    "family": "算力 / 硬件",
+    "composition": 4,
+    "src": "charts/26验货盲区.png",
+    "out": "motion/26验货盲区.gif",
+    "recipe": "segment_relay-v3",
+    "engine": "segment_relay",
+    "variant": 3,
+    "action": "横向分段逐段通电，图标按段序依次点亮",
+    "params": {
+      "segments": 4,
+      "icons": 5,
+      "icon_origin": [
+        0.52,
+        0.24
+      ]
+    }
+  },
+  {
+    "id": "27",
+    "topic": "一致性",
+    "en": "consistency",
+    "family": "推特表达",
+    "composition": 5,
+    "src": "charts/27一致性.png",
+    "out": "motion/27一致性.gif",
+    "recipe": "band_draw-v4",
+    "engine": "band_draw",
+    "variant": 4,
+    "action": "水平条带从上到下逐段描绘，末端触发圆环读数",
+    "params": {
+      "bands": 9,
+      "band_delay": 0.07,
+      "donut_center": [
+        0.84,
+        0.72
+      ],
+      "donut_r": 0.026
+    }
+  },
+  {
+    "id": "28",
+    "topic": "信任",
+    "en": "trust scale",
+    "family": "推特表达",
+    "composition": 2,
+    "src": "charts/28信任.png",
+    "out": "motion/28信任.gif",
+    "recipe": "bezier_relay-v3",
+    "engine": "bezier_relay",
+    "variant": 3,
+    "action": "弧线路径上逐条发出蓝色信标并在终点触发环形响应",
+    "params": {
+      "arcs": 3,
+      "stagger": 0.26,
+      "dot_r": 11,
+      "globe": [
+        0.5,
+        0.78
+      ],
+      "ring_max_r": 0.09
+    }
+  },
+  {
+    "id": "29",
+    "topic": "女性主义",
+    "en": "feminism",
+    "family": "推特表达",
+    "composition": 3,
+    "src": "charts/29女性主义.png",
+    "out": "motion/29女性主义.gif",
+    "recipe": "card_level_fill-v4",
+    "engine": "card_level_fill",
+    "variant": 4,
+    "action": "并排卡片内的液位按 staggering 逐格抬升",
+    "params": {
+      "cards": 7,
+      "card_top": 0.22,
+      "card_bottom": 0.86,
+      "card_x": [
+        0.16,
+        0.84
+      ],
+      "stagger": 0.14
+    }
+  },
+  {
+    "id": "30",
+    "topic": "好奇心",
+    "en": "curiosity",
+    "family": "推特表达",
+    "composition": 7,
+    "src": "charts/30好奇心.png",
+    "out": "motion/30好奇心.gif",
+    "recipe": "column_injection-v3",
+    "engine": "column_injection",
+    "variant": 3,
+    "action": "竖向管路按错位时差逐根注入并推高指示器",
+    "params": {
+      "pipes": 4,
+      "stagger": 0.2,
+      "indicators": 6
+    }
+  },
+  {
+    "id": "31",
+    "topic": "算力即权力",
+    "en": "compute is power",
+    "family": "算力 / 硬件",
+    "composition": 5,
+    "src": "charts/31算力即权力.png",
+    "out": "motion/31算力即权力.gif",
+    "recipe": "three_column_cascade-v4",
+    "engine": "three_column_cascade",
+    "variant": 4,
+    "action": "三列分区按不同延迟级联填充",
+    "params": {
+      "columns": [
+        [
+          0.08,
+          0.4
+        ],
+        [
+          0.42,
+          0.7
+        ],
+        [
+          0.72,
+          0.96
+        ]
+      ],
+      "delays": [
+        0.0,
+        0.34,
+        0.16
+      ]
+    }
+  },
+  {
+    "id": "32",
+    "topic": "决策者",
+    "en": "decision maker",
+    "family": "算力 / 硬件",
+    "composition": 2,
+    "src": "charts/32决策者.png",
+    "out": "motion/32决策者.gif",
+    "recipe": "radial_wave-v3",
+    "engine": "radial_wave",
+    "variant": 3,
+    "action": "以画面节点为源的上下两组径向波前扩散",
+    "params": {
+      "center_top": [
+        0.7,
+        0.22
+      ],
+      "center_bottom": [
+        0.3,
+        0.8
+      ],
+      "lower_delay": 0.38,
+      "wave_width": 0.13
+    }
+  },
+  {
+    "id": "33",
+    "topic": "出口管制",
+    "en": "export control",
+    "family": "算力 / 硬件",
+    "composition": 1,
+    "src": "charts/33出口管制.png",
+    "out": "motion/33出口管制.gif",
+    "recipe": "segment_relay-v4",
+    "engine": "segment_relay",
+    "variant": 4,
+    "action": "横向分段逐段通电，图标按段序依次点亮",
+    "params": {
+      "segments": 8,
+      "icons": 12,
+      "icon_origin": [
+        0.86,
+        0.74
+      ]
+    }
+  },
+  {
+    "id": "34",
+    "topic": "卡主",
+    "en": "GPU owner",
+    "family": "算力 / 硬件",
+    "composition": 8,
+    "src": "charts/34卡主.png",
+    "out": "motion/34卡主.gif",
+    "recipe": "radial_wave-v4",
+    "engine": "radial_wave",
+    "variant": 4,
+    "action": "以画面节点为源的上下两组径向波前扩散",
+    "params": {
+      "center_top": [
+        0.5,
+        0.5
+      ],
+      "center_bottom": [
+        0.5,
+        0.5
+      ],
+      "lower_delay": 0.2,
+      "wave_width": 0.05
+    }
+  },
+  {
+    "id": "35",
+    "topic": "批文",
+    "en": "approval document",
+    "family": "算力 / 硬件",
+    "composition": 6,
+    "src": "charts/35批文.png",
+    "out": "motion/35批文.gif",
+    "recipe": "concentric_rings-v3",
+    "engine": "concentric_rings",
+    "variant": 3,
+    "action": "同心环按延迟依次扩张并联动四周卡片角标",
+    "params": {
+      "center": [
+        0.68,
+        0.6
+      ],
+      "rings": 2,
+      "ring_delay": 0.36,
+      "card_corners": 4
+    }
+  },
+  {
+    "id": "36",
+    "topic": "折旧",
+    "en": "depreciation",
+    "family": "算力 / 硬件",
+    "composition": 5,
+    "src": "charts/36折旧.png",
+    "out": "motion/36折旧.gif",
+    "recipe": "lane_particles-v4",
+    "engine": "lane_particles",
+    "variant": 4,
+    "action": "多条平行通道上的蓝色节点沿既定路线接力汇聚",
+    "params": {
+      "lanes": 9,
+      "phases": [
+        0.0,
+        0.05,
+        0.1
+      ],
+      "dot_r": 6,
+      "converge_at": [
+        0.9,
+        0.78
+      ]
+    }
+  },
+  {
+    "id": "37",
+    "topic": "熟人价",
+    "en": "relationship price",
+    "family": "算力 / 硬件",
+    "composition": 8,
+    "src": "charts/37熟人价.png",
+    "out": "motion/37熟人价.gif",
+    "recipe": "bezier_relay-v4",
+    "engine": "bezier_relay",
+    "variant": 4,
+    "action": "弧线路径上逐条发出蓝色信标并在终点触发环形响应",
+    "params": {
+      "arcs": 7,
+      "stagger": 0.08,
+      "dot_r": 6,
+      "globe": [
+        0.7,
+        0.24
+      ],
+      "ring_max_r": 0.18
+    }
+  },
+  {
+    "id": "38",
+    "topic": "白手套",
+    "en": "white-glove intermediary",
+    "family": "算力 / 硬件",
+    "composition": 3,
+    "src": "charts/38白手套.png",
+    "out": "motion/38白手套.gif",
+    "recipe": "three_column_cascade-v5",
+    "engine": "three_column_cascade",
+    "variant": 5,
+    "action": "三列分区按不同延迟级联填充",
+    "params": {
+      "columns": [
+        [
+          0.22,
+          0.38
+        ],
+        [
+          0.42,
+          0.58
+        ],
+        [
+          0.62,
+          0.78
+        ]
+      ],
+      "delays": [
+        0.28,
+        0.08,
+        0.44
+      ]
+    }
+  },
+  {
+    "id": "39",
+    "topic": "算力交割",
+    "en": "compute delivery",
+    "family": "算力 / 硬件",
+    "composition": 1,
+    "src": "charts/39算力交割.png",
+    "out": "motion/39算力交割.gif",
+    "recipe": "band_draw-v5",
+    "engine": "band_draw",
+    "variant": 5,
+    "action": "水平条带从上到下逐段描绘，末端触发圆环读数",
+    "params": {
+      "bands": 5,
+      "band_delay": 0.19,
+      "donut_center": [
+        0.34,
+        0.86
+      ],
+      "donut_r": 0.048
+    }
+  },
+  {
+    "id": "40",
+    "topic": "算力租客",
+    "en": "compute tenant",
+    "family": "算力 / 硬件",
+    "composition": 4,
+    "src": "charts/40算力租客.png",
+    "out": "motion/40算力租客.gif",
+    "recipe": "column_injection-v4",
+    "engine": "column_injection",
+    "variant": 4,
+    "action": "竖向管路按错位时差逐根注入并推高指示器",
+    "params": {
+      "pipes": 11,
+      "stagger": 0.05,
+      "indicators": 10
+    }
+  },
+  {
+    "id": "41",
+    "topic": "桥接",
+    "en": "bridging",
+    "family": "推特表达",
+    "composition": 7,
+    "src": "charts/41桥接.png",
+    "out": "motion/41桥接.gif",
+    "recipe": "segment_relay-v5",
+    "engine": "segment_relay",
+    "variant": 5,
+    "action": "横向分段逐段通电，图标按段序依次点亮",
+    "params": {
+      "segments": 7,
+      "icons": 8,
+      "icon_origin": [
+        0.38,
+        0.52
+      ]
+    }
+  },
+  {
+    "id": "42",
+    "topic": "钱包",
+    "en": "wallet",
+    "family": "Token / 链上",
+    "composition": 2,
+    "src": "charts/42钱包.png",
+    "out": "motion/42钱包.gif",
+    "recipe": "concentric_rings-v4",
+    "engine": "concentric_rings",
+    "variant": 4,
+    "action": "同心环按延迟依次扩张并联动四周卡片角标",
+    "params": {
+      "center": [
+        0.5,
+        0.28
+      ],
+      "rings": 6,
+      "ring_delay": 0.09,
+      "card_corners": 12
+    }
+  },
+  {
+    "id": "43",
+    "topic": "Gas费",
+    "en": "gas fee",
+    "family": "Token / 链上",
+    "composition": 1,
+    "src": "charts/43Gas费.png",
+    "out": "motion/43Gas费.gif",
+    "recipe": "lane_particles-v5",
+    "engine": "lane_particles",
+    "variant": 5,
+    "action": "多条平行通道上的蓝色节点沿既定路线接力汇聚",
+    "params": {
+      "lanes": 13,
+      "phases": [
+        0.0,
+        0.2,
+        0.38
+      ],
+      "dot_r": 9,
+      "converge_at": [
+        0.2,
+        0.22
+      ]
+    }
+  },
+  {
+    "id": "44",
+    "topic": "交易所热钱包",
+    "en": "exchange hot wallet",
+    "family": "Token / 链上",
+    "composition": 6,
+    "src": "charts/44交易所热钱包.png",
+    "out": "motion/44交易所热钱包.gif",
+    "recipe": "closed_loop_relay-v4",
+    "engine": "closed_loop_relay",
+    "variant": 4,
+    "action": "闭环周游的蓝色信标经过齿轮与箭头节点",
+    "params": {
+      "loop_box": [
+        0.22,
+        0.14,
+        0.78,
+        0.86
+      ],
+      "corner_r": 0.16,
+      "gear": [
+        0.5,
+        0.3
+      ],
+      "arrows": [
+        [
+          0.3,
+          0.72
+        ],
+        [
+          0.7,
+          0.28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "45",
+    "topic": "保证金",
+    "en": "margin",
+    "family": "量化 / 交易",
+    "composition": 5,
+    "src": "charts/45保证金.png",
+    "out": "motion/45保证金.gif",
+    "recipe": "bezier_relay-v5",
+    "engine": "bezier_relay",
+    "variant": 5,
+    "action": "弧线路径上逐条发出蓝色信标并在终点触发环形响应",
+    "params": {
+      "arcs": 5,
+      "stagger": 0.22,
+      "dot_r": 9,
+      "globe": [
+        0.32,
+        0.55
+      ],
+      "ring_max_r": 0.13
+    }
+  },
+  {
+    "id": "46",
+    "topic": "模型优势",
+    "en": "model edge",
+    "family": "量化 / 交易",
+    "composition": 3,
+    "src": "charts/46模型优势.png",
+    "out": "motion/46模型优势.gif",
+    "recipe": "card_level_fill-v5",
+    "engine": "card_level_fill",
+    "variant": 5,
+    "action": "并排卡片内的液位按 staggering 逐格抬升",
+    "params": {
+      "cards": 5,
+      "card_top": 0.48,
+      "card_bottom": 0.76,
+      "card_x": [
+        0.3,
+        0.94
+      ],
+      "stagger": 0.24
+    }
+  },
+  {
+    "id": "47",
+    "topic": "稳定币",
+    "en": "stablecoin",
+    "family": "Token / 链上",
+    "composition": 3,
+    "src": "charts/47稳定币.png",
+    "out": "motion/47稳定币.gif",
+    "recipe": "radial_wave-v5",
+    "engine": "radial_wave",
+    "variant": 5,
+    "action": "以画面节点为源的上下两组径向波前扩散",
+    "params": {
+      "center_top": [
+        0.18,
+        0.7
+      ],
+      "center_bottom": [
+        0.84,
+        0.28
+      ],
+      "lower_delay": 0.44,
+      "wave_width": 0.11
+    }
+  },
+  {
+    "id": "48",
+    "topic": "空投",
+    "en": "airdrop",
+    "family": "Token / 链上",
+    "composition": 8,
+    "src": "charts/48空投.png",
+    "out": "motion/48空投.gif",
+    "recipe": "closed_loop_relay-v5",
+    "engine": "closed_loop_relay",
+    "variant": 5,
+    "action": "闭环周游的蓝色信标经过齿轮与箭头节点",
+    "params": {
+      "loop_box": [
+        0.1,
+        0.24,
+        0.9,
+        0.76
+      ],
+      "corner_r": 0.09,
+      "gear": [
+        0.28,
+        0.66
+      ],
+      "arrows": [
+        [
+          0.44,
+          0.44
+        ],
+        [
+          0.56,
+          0.56
+        ]
+      ]
+    }
+  },
+  {
+    "id": "49",
+    "topic": "质押",
+    "en": "staking",
+    "family": "Token / 链上",
+    "composition": 6,
+    "src": "charts/49质押.png",
+    "out": "motion/49质押.gif",
+    "recipe": "concentric_rings-v5",
+    "engine": "concentric_rings",
+    "variant": 5,
+    "action": "同心环按延迟依次扩张并联动四周卡片角标",
+    "params": {
+      "center": [
+        0.44,
+        0.72
+      ],
+      "rings": 4,
+      "ring_delay": 0.28,
+      "card_corners": 7
+    }
+  },
+  {
+    "id": "50",
+    "topic": "链上收益",
+    "en": "on-chain yield",
+    "family": "Token / 链上",
+    "composition": 2,
+    "src": "charts/50链上收益.png",
+    "out": "motion/50链上收益.gif",
+    "recipe": "column_injection-v5",
+    "engine": "column_injection",
+    "variant": 5,
+    "action": "竖向管路按错位时差逐根注入并推高指示器",
+    "params": {
+      "pipes": 7,
+      "stagger": 0.15,
+      "indicators": 14
+    }
+  }
+]

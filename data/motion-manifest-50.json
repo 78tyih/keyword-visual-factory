@@ -1,0 +1,302 @@
+[
+  {
+    "id": "01",
+    "out": "motion/01价差.gif",
+    "recipe": "lane_particles-v1",
+    "engine": "lane_particles"
+  },
+  {
+    "id": "02",
+    "out": "motion/02资金费率.gif",
+    "recipe": "band_draw-v1",
+    "engine": "band_draw"
+  },
+  {
+    "id": "03",
+    "out": "motion/03验货.gif",
+    "recipe": "segment_relay-v1",
+    "engine": "segment_relay"
+  },
+  {
+    "id": "04",
+    "out": "motion/04确权.gif",
+    "recipe": "radial_wave-v1",
+    "engine": "radial_wave"
+  },
+  {
+    "id": "05",
+    "out": "motion/05结算.gif",
+    "recipe": "three_column_cascade-v1",
+    "engine": "three_column_cascade"
+  },
+  {
+    "id": "06",
+    "out": "motion/06AI吞电.gif",
+    "recipe": "column_injection-v1",
+    "engine": "column_injection"
+  },
+  {
+    "id": "07",
+    "out": "motion/07下注.gif",
+    "recipe": "bezier_relay-v1",
+    "engine": "bezier_relay"
+  },
+  {
+    "id": "08",
+    "out": "motion/08信任资产.gif",
+    "recipe": "concentric_rings-v1",
+    "engine": "concentric_rings"
+  },
+  {
+    "id": "09",
+    "out": "motion/09信息差.gif",
+    "recipe": "card_level_fill-v1",
+    "engine": "card_level_fill"
+  },
+  {
+    "id": "10",
+    "out": "motion/10信息聚合.gif",
+    "recipe": "segment_relay-v2",
+    "engine": "segment_relay"
+  },
+  {
+    "id": "11",
+    "out": "motion/11出金.gif",
+    "recipe": "band_draw-v2",
+    "engine": "band_draw"
+  },
+  {
+    "id": "12",
+    "out": "motion/12卖服务.gif",
+    "recipe": "bezier_relay-v2",
+    "engine": "bezier_relay"
+  },
+  {
+    "id": "13",
+    "out": "motion/13回撤.gif",
+    "recipe": "three_column_cascade-v2",
+    "engine": "three_column_cascade"
+  },
+  {
+    "id": "14",
+    "out": "motion/14对冲双腿.gif",
+    "recipe": "card_level_fill-v2",
+    "engine": "card_level_fill"
+  },
+  {
+    "id": "15",
+    "out": "motion/15居间费.gif",
+    "recipe": "lane_particles-v2",
+    "engine": "lane_particles"
+  },
+  {
+    "id": "16",
+    "out": "motion/16延迟套利.gif",
+    "recipe": "radial_wave-v2",
+    "engine": "radial_wave"
+  },
+  {
+    "id": "17",
+    "out": "motion/17强平.gif",
+    "recipe": "lane_particles-v3",
+    "engine": "lane_particles"
+  },
+  {
+    "id": "18",
+    "out": "motion/18托管.gif",
+    "recipe": "closed_loop_relay-v1",
+    "engine": "closed_loop_relay"
+  },
+  {
+    "id": "19",
+    "out": "motion/19早一步.gif",
+    "recipe": "column_injection-v2",
+    "engine": "column_injection"
+  },
+  {
+    "id": "20",
+    "out": "motion/20杠杆.gif",
+    "recipe": "three_column_cascade-v3",
+    "engine": "three_column_cascade"
+  },
+  {
+    "id": "21",
+    "out": "motion/21现金流.gif",
+    "recipe": "card_level_fill-v3",
+    "engine": "card_level_fill"
+  },
+  {
+    "id": "22",
+    "out": "motion/22策略失效.gif",
+    "recipe": "closed_loop_relay-v2",
+    "engine": "closed_loop_relay"
+  },
+  {
+    "id": "23",
+    "out": "motion/23统计偏离.gif",
+    "recipe": "closed_loop_relay-v3",
+    "engine": "closed_loop_relay"
+  },
+  {
+    "id": "24",
+    "out": "motion/24赔率.gif",
+    "recipe": "concentric_rings-v2",
+    "engine": "concentric_rings"
+  },
+  {
+    "id": "25",
+    "out": "motion/25跨所价差.gif",
+    "recipe": "band_draw-v3",
+    "engine": "band_draw"
+  },
+  {
+    "id": "26",
+    "out": "motion/26验货盲区.gif",
+    "recipe": "segment_relay-v3",
+    "engine": "segment_relay"
+  },
+  {
+    "id": "27",
+    "out": "motion/27一致性.gif",
+    "recipe": "band_draw-v4",
+    "engine": "band_draw"
+  },
+  {
+    "id": "28",
+    "out": "motion/28信任.gif",
+    "recipe": "bezier_relay-v3",
+    "engine": "bezier_relay"
+  },
+  {
+    "id": "29",
+    "out": "motion/29女性主义.gif",
+    "recipe": "card_level_fill-v4",
+    "engine": "card_level_fill"
+  },
+  {
+    "id": "30",
+    "out": "motion/30好奇心.gif",
+    "recipe": "column_injection-v3",
+    "engine": "column_injection"
+  },
+  {
+    "id": "31",
+    "out": "motion/31算力即权力.gif",
+    "recipe": "three_column_cascade-v4",
+    "engine": "three_column_cascade"
+  },
+  {
+    "id": "32",
+    "out": "motion/32决策者.gif",
+    "recipe": "radial_wave-v3",
+    "engine": "radial_wave"
+  },
+  {
+    "id": "33",
+    "out": "motion/33出口管制.gif",
+    "recipe": "segment_relay-v4",
+    "engine": "segment_relay"
+  },
+  {
+    "id": "34",
+    "out": "motion/34卡主.gif",
+    "recipe": "radial_wave-v4",
+    "engine": "radial_wave"
+  },
+  {
+    "id": "35",
+    "out": "motion/35批文.gif",
+    "recipe": "concentric_rings-v3",
+    "engine": "concentric_rings"
+  },
+  {
+    "id": "36",
+    "out": "motion/36折旧.gif",
+    "recipe": "lane_particles-v4",
+    "engine": "lane_particles"
+  },
+  {
+    "id": "37",
+    "out": "motion/37熟人价.gif",
+    "recipe": "bezier_relay-v4",
+    "engine": "bezier_relay"
+  },
+  {
+    "id": "38",
+    "out": "motion/38白手套.gif",
+    "recipe": "three_column_cascade-v5",
+    "engine": "three_column_cascade"
+  },
+  {
+    "id": "39",
+    "out": "motion/39算力交割.gif",
+    "recipe": "band_draw-v5",
+    "engine": "band_draw"
+  },
+  {
+    "id": "40",
+    "out": "motion/40算力租客.gif",
+    "recipe": "column_injection-v4",
+    "engine": "column_injection"
+  },
+  {
+    "id": "41",
+    "out": "motion/41桥接.gif",
+    "recipe": "segment_relay-v5",
+    "engine": "segment_relay"
+  },
+  {
+    "id": "42",
+    "out": "motion/42钱包.gif",
+    "recipe": "concentric_rings-v4",
+    "engine": "concentric_rings"
+  },
+  {
+    "id": "43",
+    "out": "motion/43Gas费.gif",
+    "recipe": "lane_particles-v5",
+    "engine": "lane_particles"
+  },
+  {
+    "id": "44",
+    "out": "motion/44交易所热钱包.gif",
+    "recipe": "closed_loop_relay-v4",
+    "engine": "closed_loop_relay"
+  },
+  {
+    "id": "45",
+    "out": "motion/45保证金.gif",
+    "recipe": "bezier_relay-v5",
+    "engine": "bezier_relay"
+  },
+  {
+    "id": "46",
+    "out": "motion/46模型优势.gif",
+    "recipe": "card_level_fill-v5",
+    "engine": "card_level_fill"
+  },
+  {
+    "id": "47",
+    "out": "motion/47稳定币.gif",
+    "recipe": "radial_wave-v5",
+    "engine": "radial_wave"
+  },
+  {
+    "id": "48",
+    "out": "motion/48空投.gif",
+    "recipe": "closed_loop_relay-v5",
+    "engine": "closed_loop_relay"
+  },
+  {
+    "id": "49",
+    "out": "motion/49质押.gif",
+    "recipe": "concentric_rings-v5",
+    "engine": "concentric_rings"
+  },
+  {
+    "id": "50",
+    "out": "motion/50链上收益.gif",
+    "recipe": "column_injection-v5",
+    "engine": "column_injection"
+  }
+]

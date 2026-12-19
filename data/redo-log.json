@@ -1,0 +1,60 @@
+{
+  "reason": "整批验收发现 7 张蓝色路径过弱、2 张出现实心蓝块；加强提示词后重制，旧版归档不删除",
+  "threshold_unchanged": true,
+  "items": [
+    {
+      "id": "02",
+      "topic": "资金费率",
+      "retired": "charts/retired/02资金费率-v1.png",
+      "active": "charts/02资金费率.png"
+    },
+    {
+      "id": "04",
+      "topic": "确权",
+      "retired": "charts/retired/04确权-v1.png",
+      "active": "charts/04确权.png"
+    },
+    {
+      "id": "29",
+      "topic": "女性主义",
+      "retired": "charts/retired/29女性主义-v1.png",
+      "active": "charts/29女性主义.png"
+    },
+    {
+      "id": "37",
+      "topic": "熟人价",
+      "retired": "charts/retired/37熟人价-v1.png",
+      "active": "charts/37熟人价.png"
+    },
+    {
+      "id": "42",
+      "topic": "钱包",
+      "retired": "charts/retired/42钱包-v1.png",
+      "active": "charts/42钱包.png"
+    },
+    {
+      "id": "44",
+      "topic": "交易所热钱包",
+      "retired": "charts/retired/44交易所热钱包-v1.png",
+      "active": "charts/44交易所热钱包.png"
+    },
+    {
+      "id": "45",
+      "topic": "保证金",
+      "retired": "charts/retired/45保证金-v1.png",
+      "active": "charts/45保证金.png"
+    },
+    {
+      "id": "09",
+      "topic": "信息差",
+      "retired": "charts/retired/09信息差-v1.png",
+      "active": "charts/09信息差.png"
+    },
+    {
+      "id": "21",
+      "topic": "现金流",
+      "retired": "charts/retired/21现金流-v1.png",
+      "active": "charts/21现金流.png"
+    }
+  ]
+}

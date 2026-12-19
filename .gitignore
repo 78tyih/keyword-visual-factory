@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.tmp/
+
+# 归档旧版与重制暂存，本地保留不删除，但不入库
+charts/retired/
+charts/redo/
+
+# 已废弃的高斯光斑引擎小样
+site/动态验收-50张小样.gif
+/tmp/

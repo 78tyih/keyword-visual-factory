@@ -1,0 +1,99 @@
+{
+  "spec": {
+    "width": 720,
+    "fps": 15,
+    "seconds": 6.0,
+    "frames": 90,
+    "loop": "none",
+    "method": "沿既有蓝线逐段通电 + 多 ROI 因果编排 + 淡蓝节点切 solid；不新增蓝色像素、无 glow/blur/trails/particles",
+    "why_not_old_engines": "3 张小样显示旧引擎在细线稿上生成蓝色高斯模糊光斑，与用户已否定的蓝色光效风格冲突"
+  },
+  "thresholds": {
+    "coverage_growth": 0.3,
+    "coverage_monotone": true,
+    "max_off_blue_frame_change": 0.001,
+    "terminal_hold_mean_diff": 0.01
+  },
+  "count": 3,
+  "passed": 3,
+  "items": [
+    {
+      "id": "01",
+      "topic": "价差",
+      "axis": "x",
+      "direction": "forward",
+      "layout": "halves_x",
+      "recipe": "power-x-halves_x-forward",
+      "blue_px": 1732,
+      "coverage_start": 0.0,
+      "coverage_end": 0.989,
+      "coverage_growth": 0.989,
+      "coverage_monotone": true,
+      "max_off_blue_frame_change": 0.00031,
+      "terminal_hold_mean_diff": 0.0,
+      "frames": 90,
+      "size": [
+        720,
+        405
+      ],
+      "loop": null,
+      "total_sec": 6.0,
+      "bytes": 105057,
+      "max_frame_diff": 0.119,
+      "cumulative_diff_ref": 0.025,
+      "ok": true
+    },
+    {
+      "id": "21",
+      "topic": "现金流",
+      "axis": "y",
+      "direction": "forward",
+      "layout": "halves_x",
+      "recipe": "power-y-halves_x-forward",
+      "blue_px": 2981,
+      "coverage_start": 0.0,
+      "coverage_end": 0.9735,
+      "coverage_growth": 0.9735,
+      "coverage_monotone": true,
+      "max_off_blue_frame_change": 0.00039,
+      "terminal_hold_mean_diff": 0.0,
+      "frames": 90,
+      "size": [
+        720,
+        405
+      ],
+      "loop": null,
+      "total_sec": 6.0,
+      "bytes": 181338,
+      "max_frame_diff": 0.135,
+      "cumulative_diff_ref": 0.033,
+      "ok": true
+    },
+    {
+      "id": "50",
+      "topic": "链上收益",
+      "axis": "angle",
+      "direction": "reverse",
+      "layout": "center_out",
+      "recipe": "power-angle-center_out-reverse",
+      "blue_px": 2672,
+      "coverage_start": 0.0,
+      "coverage_end": 0.9644,
+      "coverage_growth": 0.9644,
+      "coverage_monotone": true,
+      "max_off_blue_frame_change": 0.00062,
+      "terminal_hold_mean_diff": 0.0,
+      "frames": 90,
+      "size": [
+        720,
+        405
+      ],
+      "loop": null,
+      "total_sec": 6.0,
+      "bytes": 118524,
+      "max_frame_diff": 0.251,
+      "cumulative_diff_ref": 0.045,
+      "ok": true
+    }
+  ]
+}

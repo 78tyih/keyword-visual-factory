@@ -1,0 +1,1456 @@
+{
+  "method": "Eagle 本地 API 资产命名跨批次词频（推特主题素材，非直连 Twitter API 的推文词频）",
+  "library": "Sera 资源库",
+  "folders": {
+    "推特持续表达": "MX26BADH5QU1F",
+    "AI×Quant×GPU 关键词": "MX26N1PW89M7F",
+    "Web3 × 交易主题": "MX2A31T5ZJKC0",
+    "动态GIF · 推特表达×AI算力×Web3交易": "MX2Q596RV9VEQ",
+    "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）": "MXCT3L6DFZ6X5",
+    "算力经济社会学 · 大幅动作GIF（10条）": "MXFDJR257TDI1",
+    "动态GIF · 固定话题": "MXMRQ0HU6BH1I"
+  },
+  "corpus_size": 164,
+  "distinct_topics": 70,
+  "family_sizes": {
+    "量化 / 交易": 21,
+    "Token / 链上": 21,
+    "算力 / 硬件": 15,
+    "资金 / 服务": 8,
+    "推特表达": 5
+  },
+  "ranked": [
+    {
+      "topic": "价差",
+      "count": 6,
+      "batch_count": 4,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 08｜08-跨所价差"
+        },
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 04｜04-价差"
+        },
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "21-价差搬运"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "18-ai_08-跨所价差-v4"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "14-ai_04-价差-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-08 跨所价差"
+        }
+      ]
+    },
+    {
+      "topic": "资金费率",
+      "count": 5,
+      "batch_count": 4,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 07｜07-资金费率"
+        },
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "33-资金费率"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "17-ai_07-资金费率-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-33 资金费率"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-07 资金费率"
+        }
+      ]
+    },
+    {
+      "topic": "验货",
+      "count": 4,
+      "batch_count": 4,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 03｜03-验货盲区"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "13-ai_03-验货盲区-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-03 验货盲区"
+        },
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "05-验货"
+        }
+      ]
+    },
+    {
+      "topic": "确权",
+      "count": 4,
+      "batch_count": 3,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "32-确权"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "42-quant_32-确权-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-11 NFT确权"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-32-确权"
+        }
+      ]
+    },
+    {
+      "topic": "结算",
+      "count": 4,
+      "batch_count": 3,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "28-结算"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "39-quant_28-结算-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "NEW-黄金结算"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-28-结算"
+        }
+      ]
+    },
+    {
+      "topic": "AI吞电",
+      "count": 3,
+      "batch_count": 3,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 02｜02-AI吞电"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "12-ai_02-AI吞电-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-02 AI吞电"
+        }
+      ]
+    },
+    {
+      "topic": "下注",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "27-下注"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "38-quant_27-下注-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-27-下注"
+        }
+      ]
+    },
+    {
+      "topic": "信任资产",
+      "count": 3,
+      "batch_count": 3,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 11｜11-信任资产"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "21-ai_11-信任资产-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-11 信任资产"
+        }
+      ]
+    },
+    {
+      "topic": "信息差",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "37-信息差"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "46-quant_37-信息差-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-37-信息差"
+        }
+      ]
+    },
+    {
+      "topic": "信息聚合",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "26-信息聚合"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "37-quant_26-信息聚合-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-26-信息聚合"
+        }
+      ]
+    },
+    {
+      "topic": "出金",
+      "count": 3,
+      "batch_count": 3,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 09｜09-出金"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "19-ai_09-出金-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-09 出金"
+        }
+      ]
+    },
+    {
+      "topic": "卖服务",
+      "count": 3,
+      "batch_count": 3,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 12｜12-卖服务"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "22-ai_12-卖服务-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-12 卖服务"
+        }
+      ]
+    },
+    {
+      "topic": "回撤",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 06｜06-回撤"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "16-ai_06-回撤-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-06 回撤"
+        }
+      ]
+    },
+    {
+      "topic": "对冲双腿",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "23-对冲双腿"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "34-quant_23-对冲双腿-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-23-对冲双腿"
+        }
+      ]
+    },
+    {
+      "topic": "居间费",
+      "count": 3,
+      "batch_count": 3,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 10｜10-居间费"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "20-ai_10-居间费-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-10 居间费"
+        }
+      ]
+    },
+    {
+      "topic": "延迟套利",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "24-延迟套利"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "35-quant_24-延迟套利-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-24-延迟套利"
+        }
+      ]
+    },
+    {
+      "topic": "强平",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "36-强平"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "45-quant_36-强平-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-36-强平"
+        }
+      ]
+    },
+    {
+      "topic": "托管",
+      "count": 3,
+      "batch_count": 3,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "30-托管"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "40-quant_30-托管-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-30-托管"
+        }
+      ]
+    },
+    {
+      "topic": "早一步",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "38-早一步"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "47-quant_38-早一步-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-38-早一步"
+        }
+      ]
+    },
+    {
+      "topic": "杠杆",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "34-杠杆"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "43-quant_34-杠杆-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-34-杠杆"
+        }
+      ]
+    },
+    {
+      "topic": "现金流",
+      "count": 3,
+      "batch_count": 3,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "31-现金流"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "41-quant_31-现金流-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-31-现金流"
+        }
+      ]
+    },
+    {
+      "topic": "策略失效",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 05｜05-策略失效"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "15-ai_05-策略失效-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-05 策略失效"
+        }
+      ]
+    },
+    {
+      "topic": "统计偏离",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "22-统计偏离"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "33-quant_22-统计偏离-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-22-统计偏离"
+        }
+      ]
+    },
+    {
+      "topic": "赔率",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "25-赔率"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "36-quant_25-赔率-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-25-赔率"
+        }
+      ]
+    },
+    {
+      "topic": "跨所价差",
+      "count": 3,
+      "batch_count": 3,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 08｜08-跨所价差"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "18-ai_08-跨所价差-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-08 跨所价差"
+        }
+      ]
+    },
+    {
+      "topic": "验货盲区",
+      "count": 3,
+      "batch_count": 3,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 03｜03-验货盲区"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "13-ai_03-验货盲区-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-AI-03 验货盲区"
+        }
+      ]
+    },
+    {
+      "topic": "一致性",
+      "count": 4,
+      "batch_count": 2,
+      "family": "推特表达",
+      "hits": [
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 02｜02-consistency-slices"
+        },
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 01｜01-consistency-front"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "02-tweet_02-consistency-slices-v4"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "01-tweet_01-consistency-front-v4"
+        }
+      ]
+    },
+    {
+      "topic": "信任",
+      "count": 4,
+      "batch_count": 2,
+      "family": "推特表达",
+      "hits": [
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 06｜06-trust-scale"
+        },
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 05｜05-trust-cards"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "06-tweet_06-trust-scale-v4"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "05-tweet_05-trust-cards-v4"
+        }
+      ]
+    },
+    {
+      "topic": "女性主义",
+      "count": 4,
+      "batch_count": 2,
+      "family": "推特表达",
+      "hits": [
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 04｜04-feminism-hands"
+        },
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 03｜03-feminism-step"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "04-tweet_04-feminism-hands-v4"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "03-tweet_03-feminism-step-v4"
+        }
+      ]
+    },
+    {
+      "topic": "好奇心",
+      "count": 4,
+      "batch_count": 2,
+      "family": "推特表达",
+      "hits": [
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 08｜08-curiosity-maze"
+        },
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 07｜07-curiosity-doors"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "08-tweet_08-curiosity-maze-v4"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "07-tweet_07-curiosity-doors-v4"
+        }
+      ]
+    },
+    {
+      "topic": "桥接",
+      "count": 4,
+      "batch_count": 2,
+      "family": "推特表达",
+      "hits": [
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 10｜10-bridge-span"
+        },
+        {
+          "folder": "推特持续表达",
+          "name": "推特持续表达 09｜09-bridge-circles"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "10-tweet_10-bridge-span-v4"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "09-tweet_09-bridge-circles-v4"
+        }
+      ]
+    },
+    {
+      "topic": "钱包",
+      "count": 3,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "30-web3_18-交易所热钱包-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-02 钱包"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-18-交易所热钱包"
+        }
+      ]
+    },
+    {
+      "topic": "Gas费",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "25-web3_10-Gas费-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-10-Gas费"
+        }
+      ]
+    },
+    {
+      "topic": "交易所热钱包",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "30-web3_18-交易所热钱包-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-18-交易所热钱包"
+        }
+      ]
+    },
+    {
+      "topic": "保证金",
+      "count": 2,
+      "batch_count": 2,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "35-保证金"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "模型优势（替代保证金·源图审核拒）"
+        }
+      ]
+    },
+    {
+      "topic": "模型优势",
+      "count": 2,
+      "batch_count": 2,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "39-模型优势"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "模型优势（替代保证金·源图审核拒）"
+        }
+      ]
+    },
+    {
+      "topic": "稳定币",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "23-web3_07-稳定币-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-07-稳定币"
+        }
+      ]
+    },
+    {
+      "topic": "空投",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "28-web3_15-空投-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-15-空投"
+        }
+      ]
+    },
+    {
+      "topic": "算力即权力",
+      "count": 2,
+      "batch_count": 2,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "AI×Quant×GPU 关键词",
+          "name": "AI×Quant×GPU 01｜01-算力即权力"
+        },
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "11-ai_01-算力即权力-v4"
+        }
+      ]
+    },
+    {
+      "topic": "质押",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "26-web3_12-质押-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-12-质押"
+        }
+      ]
+    },
+    {
+      "topic": "链上收益",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "32-web3_20-链上收益-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-20-链上收益"
+        }
+      ]
+    },
+    {
+      "topic": "链上身份",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "29-web3_16-链上身份-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-16-链上身份"
+        }
+      ]
+    },
+    {
+      "topic": "零知识证明",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "31-web3_19-零知识证明-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-19-零知识证明"
+        }
+      ]
+    },
+    {
+      "topic": "预言机",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "24-web3_08-预言机-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-08-预言机"
+        }
+      ]
+    },
+    {
+      "topic": "验证者",
+      "count": 2,
+      "batch_count": 2,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 推特表达×AI算力×Web3交易",
+          "name": "27-web3_13-验证者-v4"
+        },
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V4-13-验证者"
+        }
+      ]
+    },
+    {
+      "topic": "ToB AI终端",
+      "count": 8,
+      "batch_count": 1,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·漫画动态图·只看结果"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·漫画封面·只看结果"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·Kinetic Typography·动图"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·Kinetic Typography·封面"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·Keynote Motion·动图"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·Keynote Motion·封面"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·Data Motion·动图"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "ToB AI终端·Data Motion·封面"
+        }
+      ]
+    },
+    {
+      "topic": "技术合伙人",
+      "count": 7,
+      "batch_count": 1,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "技术合伙人·漫画封面·不是找朋友"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "技术合伙人·Kinetic Typography·动图"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "技术合伙人·Kinetic Typography·封面"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "技术合伙人·Keynote Motion·动图"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "技术合伙人·Keynote Motion·封面"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "技术合伙人·Data Motion·动图"
+        },
+        {
+          "folder": "动态GIF · 固定话题",
+          "name": "技术合伙人·Data Motion·封面"
+        }
+      ]
+    },
+    {
+      "topic": "DAO投票",
+      "count": 1,
+      "batch_count": 1,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-09 DAO投票"
+        }
+      ]
+    },
+    {
+      "topic": "Layer2",
+      "count": 1,
+      "batch_count": 1,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-06 Layer2"
+        }
+      ]
+    },
+    {
+      "topic": "MEV",
+      "count": 1,
+      "batch_count": 1,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-14 MEV"
+        }
+      ]
+    },
+    {
+      "topic": "NFT确权",
+      "count": 1,
+      "batch_count": 1,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-11 NFT确权"
+        }
+      ]
+    },
+    {
+      "topic": "价差搬运",
+      "count": 1,
+      "batch_count": 1,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "21-价差搬运"
+        }
+      ]
+    },
+    {
+      "topic": "信号",
+      "count": 1,
+      "batch_count": 1,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "40-信号"
+        }
+      ]
+    },
+    {
+      "topic": "决策者",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "10-决策者"
+        }
+      ]
+    },
+    {
+      "topic": "出口管制",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "07-出口管制"
+        }
+      ]
+    },
+    {
+      "topic": "卡主",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "02-卡主"
+        }
+      ]
+    },
+    {
+      "topic": "批文",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "03-批文"
+        }
+      ]
+    },
+    {
+      "topic": "折旧",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "06-折旧"
+        }
+      ]
+    },
+    {
+      "topic": "智能合约",
+      "count": 1,
+      "batch_count": 1,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-03 智能合约"
+        }
+      ]
+    },
+    {
+      "topic": "流动性池",
+      "count": 1,
+      "batch_count": 1,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-04 流动性池"
+        }
+      ]
+    },
+    {
+      "topic": "清算",
+      "count": 1,
+      "batch_count": 1,
+      "family": "量化 / 交易",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "V3-17 清算"
+        }
+      ]
+    },
+    {
+      "topic": "熟人价",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "09-熟人价"
+        }
+      ]
+    },
+    {
+      "topic": "白手套",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "04-白手套"
+        }
+      ]
+    },
+    {
+      "topic": "算力交割",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "NEW-算力交割"
+        }
+      ]
+    },
+    {
+      "topic": "算力租客",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "08-算力租客"
+        }
+      ]
+    },
+    {
+      "topic": "算力货盘",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "NEW-算力货盘"
+        }
+      ]
+    },
+    {
+      "topic": "算力配额",
+      "count": 1,
+      "batch_count": 1,
+      "family": "算力 / 硬件",
+      "hits": [
+        {
+          "folder": "算力经济社会学 · 大幅动作GIF（10条）",
+          "name": "01-算力配额"
+        }
+      ]
+    },
+    {
+      "topic": "资产上链",
+      "count": 1,
+      "batch_count": 1,
+      "family": "Token / 链上",
+      "hits": [
+        {
+          "folder": "Web3 × 交易主题",
+          "name": "29-资产上链"
+        }
+      ]
+    },
+    {
+      "topic": "黄金现货",
+      "count": 1,
+      "batch_count": 1,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "NEW-黄金现货"
+        }
+      ]
+    },
+    {
+      "topic": "黄金结算",
+      "count": 1,
+      "batch_count": 1,
+      "family": "资金 / 服务",
+      "hits": [
+        {
+          "folder": "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）",
+          "name": "NEW-黄金结算"
+        }
+      ]
+    }
+  ],
+  "corpus_names": {
+    "推特持续表达": [
+      "推特持续表达 10｜10-bridge-span",
+      "推特持续表达 09｜09-bridge-circles",
+      "推特持续表达 08｜08-curiosity-maze",
+      "推特持续表达 07｜07-curiosity-doors",
+      "推特持续表达 06｜06-trust-scale",
+      "推特持续表达 05｜05-trust-cards",
+      "推特持续表达 04｜04-feminism-hands",
+      "推特持续表达 03｜03-feminism-step",
+      "推特持续表达 02｜02-consistency-slices",
+      "推特持续表达 01｜01-consistency-front"
+    ],
+    "AI×Quant×GPU 关键词": [
+      "AI×Quant×GPU 12｜12-卖服务",
+      "AI×Quant×GPU 11｜11-信任资产",
+      "AI×Quant×GPU 09｜09-出金",
+      "AI×Quant×GPU 10｜10-居间费",
+      "AI×Quant×GPU 08｜08-跨所价差",
+      "AI×Quant×GPU 06｜06-回撤",
+      "AI×Quant×GPU 07｜07-资金费率",
+      "AI×Quant×GPU 05｜05-策略失效",
+      "AI×Quant×GPU 04｜04-价差",
+      "AI×Quant×GPU 03｜03-验货盲区",
+      "AI×Quant×GPU 02｜02-AI吞电",
+      "AI×Quant×GPU 01｜01-算力即权力"
+    ],
+    "Web3 × 交易主题": [
+      "40-信号",
+      "39-模型优势",
+      "38-早一步",
+      "37-信息差",
+      "36-强平",
+      "35-保证金",
+      "34-杠杆",
+      "33-资金费率",
+      "32-确权",
+      "31-现金流",
+      "30-托管",
+      "29-资产上链",
+      "28-结算",
+      "27-下注",
+      "26-信息聚合",
+      "25-赔率",
+      "24-延迟套利",
+      "23-对冲双腿",
+      "22-统计偏离",
+      "21-价差搬运"
+    ],
+    "动态GIF · 推特表达×AI算力×Web3交易": [
+      "项目演示片 · 30秒 · 10条动态图",
+      "47-quant_38-早一步-v4",
+      "46-quant_37-信息差-v4",
+      "45-quant_36-强平-v4",
+      "43-quant_34-杠杆-v4",
+      "42-quant_32-确权-v4",
+      "41-quant_31-现金流-v4",
+      "40-quant_30-托管-v4",
+      "39-quant_28-结算-v4",
+      "38-quant_27-下注-v4",
+      "37-quant_26-信息聚合-v4",
+      "36-quant_25-赔率-v4",
+      "35-quant_24-延迟套利-v4",
+      "34-quant_23-对冲双腿-v4",
+      "33-quant_22-统计偏离-v4",
+      "32-web3_20-链上收益-v4",
+      "31-web3_19-零知识证明-v4",
+      "30-web3_18-交易所热钱包-v4",
+      "29-web3_16-链上身份-v4",
+      "28-web3_15-空投-v4",
+      "27-web3_13-验证者-v4",
+      "26-web3_12-质押-v4",
+      "25-web3_10-Gas费-v4",
+      "24-web3_08-预言机-v4",
+      "23-web3_07-稳定币-v4",
+      "22-ai_12-卖服务-v4",
+      "21-ai_11-信任资产-v4",
+      "20-ai_10-居间费-v4",
+      "19-ai_09-出金-v4",
+      "18-ai_08-跨所价差-v4",
+      "17-ai_07-资金费率-v4",
+      "16-ai_06-回撤-v4",
+      "15-ai_05-策略失效-v4",
+      "14-ai_04-价差-v4",
+      "13-ai_03-验货盲区-v4",
+      "12-ai_02-AI吞电-v4",
+      "11-ai_01-算力即权力-v4",
+      "10-tweet_10-bridge-span-v4",
+      "09-tweet_09-bridge-circles-v4",
+      "08-tweet_08-curiosity-maze-v4",
+      "07-tweet_07-curiosity-doors-v4",
+      "06-tweet_06-trust-scale-v4",
+      "05-tweet_05-trust-cards-v4",
+      "04-tweet_04-feminism-hands-v4",
+      "03-tweet_03-feminism-step-v4",
+      "02-tweet_02-consistency-slices-v4",
+      "01-tweet_01-consistency-front-v4"
+    ],
+    "动态GIF · 量化Web3×GPU价差×大宗贸易（50张大幅动作）": [
+      "NEW-算力交割",
+      "NEW-算力货盘",
+      "NEW-黄金结算",
+      "NEW-黄金现货",
+      "V3-33 资金费率",
+      "V3-17 清算",
+      "V3-14 MEV",
+      "V3-11 NFT确权",
+      "V3-09 DAO投票",
+      "V3-06 Layer2",
+      "V3-04 流动性池",
+      "V3-03 智能合约",
+      "V3-02 钱包",
+      "V4-38-早一步",
+      "V4-37-信息差",
+      "V4-36-强平",
+      "模型优势（替代保证金·源图审核拒）",
+      "V4-34-杠杆",
+      "V4-32-确权",
+      "V4-31-现金流",
+      "V4-30-托管",
+      "V4-28-结算",
+      "V4-27-下注",
+      "V4-26-信息聚合",
+      "V4-25-赔率",
+      "V4-24-延迟套利",
+      "V4-23-对冲双腿",
+      "V4-22-统计偏离",
+      "V4-20-链上收益",
+      "V4-19-零知识证明",
+      "V4-18-交易所热钱包",
+      "V4-16-链上身份",
+      "V4-15-空投",
+      "V4-13-验证者",
+      "V4-12-质押",
+      "V4-10-Gas费",
+      "V4-08-预言机",
+      "V4-07-稳定币",
+      "V4-AI-12 卖服务",
+      "V4-AI-11 信任资产",
+      "V4-AI-10 居间费",
+      "V4-AI-09 出金",
+      "V4-AI-08 跨所价差",
+      "V4-AI-07 资金费率",
+      "V4-AI-06 回撤",
+      "V4-AI-05 策略失效",
+      "V4-AI-04 价差",
+      "V4-AI-03 验货盲区",
+      "V4-AI-02 AI吞电",
+      "测试"
+    ],
+    "算力经济社会学 · 大幅动作GIF（10条）": [
+      "01-算力配额",
+      "10-决策者",
+      "09-熟人价",
+      "07-出口管制",
+      "06-折旧",
+      "05-验货",
+      "08-算力租客",
+      "03-批文",
+      "04-白手套",
+      "02-卡主"
+    ],
+    "动态GIF · 固定话题": [
+      "ToB AI终端·漫画动态图·只看结果",
+      "技术合伙人·漫画封面·不是找朋友",
+      "ToB AI终端·漫画封面·只看结果",
+      "技术合伙人·Kinetic Typography·动图",
+      "技术合伙人·Kinetic Typography·封面",
+      "技术合伙人·Keynote Motion·动图",
+      "技术合伙人·Keynote Motion·封面",
+      "技术合伙人·Data Motion·动图",
+      "技术合伙人·Data Motion·封面",
+      "ToB AI终端·Kinetic Typography·动图",
+      "ToB AI终端·Kinetic Typography·封面",
+      "ToB AI终端·Keynote Motion·动图",
+      "ToB AI终端·Keynote Motion·封面",
+      "ToB AI终端·Data Motion·动图",
+      "ToB AI终端·Data Motion·封面"
+    ]
+  }
+}
