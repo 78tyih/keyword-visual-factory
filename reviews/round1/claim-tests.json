@@ -1,0 +1,257 @@
+{
+  "method": "复用原合成器重放帧 + 消融 / 降采样 / 变化三分类；只测 3 张代表图",
+  "items": {
+    "01": {
+      "c1_ablation": {
+        "sub_events": [
+          {
+            "path": "sub0",
+            "roi": [
+              0.02,
+              0.04,
+              0.5,
+              0.96
+            ],
+            "normal_change": 0.0069,
+            "ablated_change": 0.0069,
+            "retained_ratio": 1.001
+          },
+          {
+            "path": "sub1",
+            "roi": [
+              0.5,
+              0.04,
+              0.98,
+              0.96
+            ],
+            "normal_change": 0.0077,
+            "ablated_change": 0.0077,
+            "retained_ratio": 0.998
+          }
+        ],
+        "mean_retained_ratio": 0.999,
+        "causal": false,
+        "interpretation": "retained≈1 说明 sub 只按钟表触发，不依赖 main 的最终状态"
+      },
+      "c2_downsample": {
+        "原生 720x405": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0014,
+            0.0064,
+            0.0065,
+            0.0065,
+            0.0064,
+            0.0064
+          ],
+          "max": 0.0065
+        },
+        "288x162": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0023,
+            0.0126,
+            0.0136,
+            0.0138,
+            0.0137,
+            0.0136
+          ],
+          "max": 0.0138
+        },
+        "网格单元 240x135": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0028,
+            0.0145,
+            0.0154,
+            0.0152,
+            0.0151,
+            0.015
+          ],
+          "max": 0.0154
+        }
+      },
+      "c3_change_types": {
+        "changed_px": 1876,
+        "recolor_only_ratio": 0.00566,
+        "shape_state_change_ratio": 0.00078,
+        "rigid_motion_ratio": 0.00461,
+        "recolor_share_of_change": 0.879,
+        "blue_first_ratio": 0.00594
+      }
+    },
+    "21": {
+      "c1_ablation": {
+        "sub_events": [
+          {
+            "path": "sub0",
+            "roi": [
+              0.02,
+              0.04,
+              0.5,
+              0.96
+            ],
+            "normal_change": 0.0108,
+            "ablated_change": 0.0107,
+            "retained_ratio": 0.991
+          },
+          {
+            "path": "sub1",
+            "roi": [
+              0.5,
+              0.04,
+              0.98,
+              0.96
+            ],
+            "normal_change": 0.0135,
+            "ablated_change": 0.0135,
+            "retained_ratio": 0.997
+          }
+        ],
+        "mean_retained_ratio": 0.994,
+        "causal": false,
+        "interpretation": "retained≈1 说明 sub 只按钟表触发，不依赖 main 的最终状态"
+      },
+      "c2_downsample": {
+        "原生 720x405": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0028,
+            0.011,
+            0.011,
+            0.011,
+            0.0108,
+            0.0107
+          ],
+          "max": 0.011
+        },
+        "288x162": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0057,
+            0.0233,
+            0.025,
+            0.0248,
+            0.0235,
+            0.0235
+          ],
+          "max": 0.025
+        },
+        "网格单元 240x135": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0063,
+            0.0258,
+            0.0278,
+            0.0274,
+            0.0262,
+            0.026
+          ],
+          "max": 0.0278
+        }
+      },
+      "c3_change_types": {
+        "changed_px": 3127,
+        "recolor_only_ratio": 0.00923,
+        "shape_state_change_ratio": 0.0015,
+        "rigid_motion_ratio": 0.00608,
+        "recolor_share_of_change": 0.861,
+        "blue_first_ratio": 0.01022
+      }
+    },
+    "50": {
+      "c1_ablation": {
+        "sub_events": [
+          {
+            "path": "sub0",
+            "roi": [
+              0.02,
+              0.04,
+              0.98,
+              0.96
+            ],
+            "normal_change": 0.0107,
+            "ablated_change": 0.0107,
+            "retained_ratio": 1.0
+          },
+          {
+            "path": "sub1",
+            "roi": [
+              0.28,
+              0.22,
+              0.72,
+              0.78
+            ],
+            "normal_change": 0.0284,
+            "ablated_change": 0.0284,
+            "retained_ratio": 1.001
+          }
+        ],
+        "mean_retained_ratio": 1.0,
+        "causal": false,
+        "interpretation": "retained≈1 说明 sub 只按钟表触发，不依赖 main 的最终状态"
+      },
+      "c2_downsample": {
+        "原生 720x405": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0,
+            0.0098,
+            0.0099,
+            0.0099,
+            0.0096,
+            0.0095
+          ],
+          "max": 0.0099
+        },
+        "288x162": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0,
+            0.0204,
+            0.0225,
+            0.0225,
+            0.0212,
+            0.0212
+          ],
+          "max": 0.0225
+        },
+        "网格单元 240x135": {
+          "per_beat_changed_ratio": [
+            0.0,
+            0.0,
+            0.0228,
+            0.0259,
+            0.0256,
+            0.024,
+            0.0236
+          ],
+          "max": 0.0259
+        }
+      },
+      "c3_change_types": {
+        "changed_px": 2780,
+        "recolor_only_ratio": 0.0081,
+        "shape_state_change_ratio": 0.00144,
+        "rigid_motion_ratio": 0.00544,
+        "recolor_share_of_change": 0.849,
+        "blue_first_ratio": 0.00916
+      }
+    }
+  },
+  "verdict": {
+    "C1_因果编排": {
+      "mean_retained_ratio": 0.998,
+      "supported": true
+    },
+    "C2_呈现放大": {
+      "native_max": 0.0091,
+      "grid_max": 0.023,
+      "supported": false
+    },
+    "C3_recolor主导": {
+      "mean_recolor_share": 0.863,
+      "supported": true
+    }
+  }
+}
