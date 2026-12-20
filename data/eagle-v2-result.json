@@ -1,0 +1,44 @@
+{
+  "library": "Sera 资源库",
+  "folder": "动态GIF · 具象仿生临摹（替换高频词 · 3张小样）",
+  "folder_id": "MXV9FUQF99HA8",
+  "tags": [
+    "具象仿生临摹",
+    "editorial comic",
+    "灰调墨线",
+    "6秒单次",
+    "GIF",
+    "零文字图示"
+  ],
+  "old_collection_kept": "MXU2JW85H9ZU6",
+  "items": [
+    {
+      "file": "01价差-窄桥交接.gif",
+      "name": "价差 · 两人窄桥交接八卡服务器",
+      "eagle_item_id": "MXV9FV4N175MM",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "06AI吞电-机房推入.gif",
+      "name": "AI吞电 · 托盘推入机柜，风扇起转",
+      "eagle_item_id": "MXV9FVXA77GGY",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "24赔率-转盘定格.gif",
+      "name": "赔率 · 转盘刚性旋转 130° 并停位",
+      "eagle_item_id": "MXV9FWPNDVVNR",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "动态验收-具象3张.gif",
+      "name": "动态验收总览 · 3 张具象动图同步播放",
+      "eagle_item_id": "MXV9FXI3L4AUP",
+      "folder_ok": true,
+      "ok": true
+    }
+  ]
+}

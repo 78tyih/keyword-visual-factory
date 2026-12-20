@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "name": "机房推入",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7426,
+      "ink": 0.0392,
+      "accent": 0.00039,
+      "frame": "charts-v2/frames/机房推入.png",
+      "frame_size": [
+        1536,
+        864
+      ]
+    },
+    {
+      "name": "窄桥交接",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8174,
+      "ink": 0.0561,
+      "accent": 0.00084,
+      "frame": "charts-v2/frames/窄桥交接.png",
+      "frame_size": [
+        1536,
+        864
+      ]
+    },
+    {
+      "name": "转盘定格",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8679,
+      "ink": 0.0441,
+      "accent": 0.00017,
+      "frame": "charts-v2/frames/转盘定格.png",
+      "frame_size": [
+        1536,
+        864
+      ]
+    }
+  ],
+  "aspect_note": "原图 2688x1536 = 7:4，非 16:9；VideoGen first_frame 用等比缩放补白到 1536x864，禁止拉伸"
+}

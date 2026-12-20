@@ -1,0 +1,60 @@
+{
+  "version": "v2-figurative-sample-3",
+  "style_source": "~/.workbuddy/skills/editorial-comic-style/references/prompt-template.md (风格固定串 v2)",
+  "reference_corpus": "Eagle MXFDJR257TDI1 / MXCT3L6DFZ6X5 的具象灰调漫画（人物 + 八卡机柜 + 现实场景），非直连 Twitter API",
+  "subject_mode": "human_metaphor",
+  "why": "用户否定抽象技术制图高频词图，要「实际的、仿生描写类的临摹画面」；改用真实人物、真实机械部件、可按现实物理逻辑运转的场景",
+  "style_lock": "Editorial comic illustration, clean black ink line art with selective grey washes, pure white background (#FFFFFF), no beige or off-white tint, no paper texture, flat 2D, low-saturation palette, ONE muted orange-red accent (#D88060) as a single visual focus, no extra bright color blocks, 16:9 wide landscape composition.",
+  "style_str": "Style: minimalist editorial manga / economic essay illustration, confident ink outlines, subtle grey wash shadows, restrained detail density, no photorealism.",
+  "no_text": "CRITICAL: absolutely NO TEXT anywhere in the image. No letters, no words, no labels, no numbers, no signatures, no readable characters of any kind. All documents, screens, seals and coins must be completely blank.",
+  "items": [
+    {
+      "id": "01",
+      "topic": "价差",
+      "name": "窄桥交接",
+      "view": "THREE-QUARTER VIEW",
+      "one_line": "两个平台之间只容一人通过的窄桥上，两人合力把一台八卡服务器箱从低价侧交到高价侧",
+      "action": "谁在对什么做什么：左侧人双手托住机箱底部递交，右侧人伸手接住机箱另一端",
+      "relation": "两人隔着窄桥完成一次交接，脚不越界",
+      "props": "八卡 GPU 服务器箱（可见风扇与散热片）、两座低矮平台、一条窄桥与细栏杆",
+      "accent": "机箱侧面一条窄橙红封条",
+      "misread": "不要画成搬砖体力活、不要画成天平、不要画成抽象箭头通道",
+      "fixed_structure": "两座平台、窄桥与栏杆轮廓在动画每一帧保持形状与空间关系不变",
+      "moving_part": "两个人形与八卡机箱",
+      "motion_goal": "机箱从左平台被稳步推过窄桥，右人接住并放到右平台，结尾桥面空出",
+      "prompt": "Editorial comic illustration, clean black ink line art with selective grey washes, pure white background (#FFFFFF), no beige or off-white tint, no paper texture, flat 2D, low-saturation palette, ONE muted orange-red accent (#D88060) as a single visual focus, no extra bright color blocks, 16:9 wide landscape composition.\n\nMain subject: TWO ordinary people in plain shirts and trousers on a narrow plank bridge between two low raised platforms, THREE-QUARTER VIEW. The left person holds the underside of a clearly recognizable eight-GPU-card server box with visible fan grilles, heatsinks and card array; the right person reaches out to receive its other end. A thin muted orange-red seal stripe on the side of the box is the single color focus. The bridge has a simple slim handrail. Scene metaphor: moving the same physical asset across a narrow gap between two prices. Both figures keep their feet on their own side. Allow a small local ground shadow and a thin platform baseline; keep all other background pure white. Keep the composition graphic, readable, well-spaced.\n\nStyle: minimalist editorial manga / economic essay illustration, confident ink outlines, subtle grey wash shadows, restrained detail density, no photorealism.\n\nCRITICAL: absolutely NO TEXT anywhere in the image. No letters, no words, no labels, no numbers, no signatures, no readable characters of any kind. All documents, screens, seals and coins must be completely blank."
+    },
+    {
+      "id": "06",
+      "topic": "AI吞电",
+      "name": "机房推入",
+      "view": "LOW THREE-QUARTER SIDE VIEW",
+      "one_line": "机房里一名工程师把带风扇的八卡服务器托盘推进机柜，另一人持空白记录板站在旁边",
+      "action": "谁在对什么做什么：蹲着的工程师双手推托盘沿导轨滑入机柜，站立者低头看空白板",
+      "relation": "一人装机、一人验收，两人不接触",
+      "props": "一排带空白状态灯的机柜、可见圆形风扇与散热片的八卡服务器托盘、导轨、空白记录板",
+      "accent": "托盘前端一个橙红拉手",
+      "misread": "不要画成抽象等距剖面、不要画成电路示意图、不要画成数据中心宣传图",
+      "fixed_structure": "机柜立柱、墙体地面线、导轨与其他机柜门在动画每一帧保持形状与空间关系不变",
+      "moving_part": "托盘、托盘上的圆形风扇、蹲着的人的手臂",
+      "motion_goal": "托盘沿导轨被完整推入机柜并卡到位，随后托盘上的风扇开始转动，站立者在空白板上做一个勾选动作",
+      "prompt": "Editorial comic illustration, clean black ink line art with selective grey washes, pure white background (#FFFFFF), no beige or off-white tint, no paper texture, flat 2D, low-saturation palette, ONE muted orange-red accent (#D88060) as a single visual focus, no extra bright color blocks, 16:9 wide landscape composition.\n\nMain subject: an engineer crouching in front of an open rack in a machine hall, LOW THREE-QUARTER SIDE VIEW, both hands pushing a clearly recognizable eight-GPU-card server tray with visible round fan grilles, heatsinks and card array along its rails into the cabinet. ONE muted orange-red pull handle at the front of the tray is the single color focus. A second person stands nearby holding a completely blank clipboard, looking down. Other rack doors and small blank status lamps are drawn as fine grey line art. Scene metaphor: physical compute capacity being installed and powered. Allow a thin floor baseline and small local shadows; keep all other background pure white. Keep the composition graphic, readable, well-spaced.\n\nStyle: minimalist editorial manga / economic essay illustration, confident ink outlines, subtle grey wash shadows, restrained detail density, no photorealism.\n\nCRITICAL: absolutely NO TEXT anywhere in the image. No letters, no words, no labels, no numbers, no signatures, no readable characters of any kind. All documents, screens, seals and coins must be completely blank."
+    },
+    {
+      "id": "24",
+      "topic": "赔率",
+      "name": "转盘定格",
+      "view": "FRONT VIEW",
+      "one_line": "一个带辐条与指针的实体大转盘，一人伸手拨动轮缘，另一人在旁观看指针停位",
+      "action": "谁在对什么做什么：左侧人手指推轮缘让盘转动，右侧人注视固定指针",
+      "relation": "一人施动、一人见证，两人不碰同一部件",
+      "props": "大直径实体转盘、可见辐条与扇形分区、固定在支架上的指针、中央轮毂",
+      "accent": "指针尖端一小块橙红",
+      "misread": "不要画成抽象同心圆信息图、不要画成仪表盘、不要画成赌场轮盘带数字",
+      "fixed_structure": "转盘外圈、支架、轮毂与固定指针在动画每一帧保持形状与空间关系不变",
+      "moving_part": "转盘内部的辐条与扇形分区（绕轮毂刚性旋转）",
+      "motion_goal": "转盘内部辐条被拨动后连续转过一个明确角度并停在指针下方某个分区，结尾与开头角度明显不同",
+      "prompt": "Editorial comic illustration, clean black ink line art with selective grey washes, pure white background (#FFFFFF), no beige or off-white tint, no paper texture, flat 2D, low-saturation palette, ONE muted orange-red accent (#D88060) as a single visual focus, no extra bright color blocks, 16:9 wide landscape composition.\n\nMain subject: a large physical wheel with visible spokes and plain radial segment divisions, mounted on a simple stand with a fixed hub and a fixed pointer, FRONT VIEW. ONE person at the left reaches out and pushes the rim with one hand; a second person stands at the right watching the pointer. A small muted orange-red tip on the fixed pointer is the single color focus. The radial segments must be completely blank, with no markings or characters. Scene metaphor: odds resolving into one outcome. Allow a thin floor baseline and small local shadows; keep all other background pure white. Keep the composition graphic, readable, well-spaced.\n\nStyle: minimalist editorial manga / economic essay illustration, confident ink outlines, subtle grey wash shadows, restrained detail density, no photorealism.\n\nCRITICAL: absolutely NO TEXT anywhere in the image. No letters, no words, no labels, no numbers, no signatures, no readable characters of any kind. All documents, screens, seals and coins must be completely blank."
+    }
+  ]
+}

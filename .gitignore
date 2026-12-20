@@ -10,3 +10,13 @@ charts/redo/
 # 已废弃的高斯光斑引擎小样
 site/动态验收-50张小样.gif
 /tmp/
+
+# v2 本地归档与生成中间产物（本地保留，不入库）
+archive/
+motion-v2/source/24-code-frames/
+motion-v2/source/*.mp4
+motion-v2/source/*.gif
+charts-v2/_preview_*.jpg
+
+# 交付 ZIP 本地保留（内含 MP4 源片），不重复入库
+motion-v2/*.zip

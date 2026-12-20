@@ -1,0 +1,23 @@
+[
+  {
+    "id": "01",
+    "out": "motion-v2/gif/01价差-窄桥交接.gif",
+    "caption": "价差 · 两人窄桥交接八卡服务器",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/窄桥交接.png"
+  },
+  {
+    "id": "06",
+    "out": "motion-v2/gif/06AI吞电-机房推入.gif",
+    "caption": "AI吞电 · 托盘推入机柜，风扇起转",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/机房推入.png"
+  },
+  {
+    "id": "24",
+    "out": "motion-v2/gif/24赔率-转盘定格.gif",
+    "caption": "赔率 · 转盘刚性旋转 130° 并停位",
+    "engine": "code-local-rigid-rotation",
+    "src": "charts-v2/转盘定格.png"
+  }
+]

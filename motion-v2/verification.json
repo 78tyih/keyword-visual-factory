@@ -1,0 +1,41 @@
+[
+  {
+    "id": "01",
+    "mp4": "窄桥交接动图.mp4",
+    "gif": "01.gif",
+    "frames": 90,
+    "loop_extension": false,
+    "width": 720,
+    "height": 405,
+    "duration_sec": 6.0,
+    "min_luma": 235.37,
+    "status": "pass",
+    "errors": []
+  },
+  {
+    "id": "06",
+    "mp4": "机房推入动图.mp4",
+    "gif": "06.gif",
+    "frames": 90,
+    "loop_extension": false,
+    "width": 720,
+    "height": 405,
+    "duration_sec": 6.0,
+    "min_luma": 227.79,
+    "status": "pass",
+    "errors": []
+  },
+  {
+    "id": "24",
+    "mp4": "转盘定格动图.mp4",
+    "gif": "24.gif",
+    "frames": 90,
+    "loop_extension": false,
+    "width": 720,
+    "height": 405,
+    "duration_sec": 6.0,
+    "min_luma": 239.42,
+    "status": "pass",
+    "errors": []
+  }
+]

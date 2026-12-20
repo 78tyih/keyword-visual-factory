@@ -1,0 +1,26 @@
+[
+  {
+    "id": "01",
+    "mp4": "窄桥交接动图.mp4",
+    "caption": "价差 · 两人窄桥交接八卡服务器",
+    "group": "运输通道",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "06",
+    "mp4": "机房推入动图.mp4",
+    "caption": "AI吞电 · 托盘推入机柜，风扇起转",
+    "group": "机房运转",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "24",
+    "mp4": "转盘定格动图.mp4",
+    "caption": "赔率 · 转盘转过明确角度并停位",
+    "group": "轮盘",
+    "status": "pass",
+    "retries": 0
+  }
+]
