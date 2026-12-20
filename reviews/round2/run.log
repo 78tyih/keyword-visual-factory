@@ -1,0 +1,6 @@
+sending brief (10560 B) to 2 channels in parallel...
+
+  kimi-k3.1            OK      573.4s   13491 chars
+  gpt-6-astra          OK      156.6s   10531 chars
+
+2/2 channels answered -> reviews/round2/manifest.json

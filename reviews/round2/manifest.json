@@ -1,0 +1,39 @@
+{
+  "brief": "reviews/round2/brief.txt",
+  "brief_bytes": 10560,
+  "ran_at": "2026-12-20T02:28:32.199703+00:00",
+  "review_config_version": "2026-11-20-gpt62-v1",
+  "channels_requested": [
+    "kimi-k3.1",
+    "gpt-6-astra"
+  ],
+  "channels_ok": [
+    "kimi-k3.1",
+    "gpt-6-astra"
+  ],
+  "requested_models": {
+    "kimi-k3.1": "kimi-code/k3.1-pro",
+    "gpt-6-astra": "gpt-6-astra"
+  },
+  "model_identity_policy": "requested_model records the configured model only; verify the actual model from the CLI log or provider response before reporting it.",
+  "results": [
+    {
+      "channel": "kimi-k3.1",
+      "requested_model": "kimi-code/k3.1-pro",
+      "status": "OK",
+      "seconds": 573.4,
+      "chars": 13491,
+      "raw": "reviews/round2/answer-kimi-k3.1.md",
+      "stderr_tail": ""
+    },
+    {
+      "channel": "gpt-6-astra",
+      "requested_model": "gpt-6-astra",
+      "status": "OK",
+      "seconds": 156.6,
+      "chars": 10531,
+      "raw": "reviews/round2/answer-gpt-6-astra.md",
+      "stderr_tail": ""
+    }
+  ]
+}

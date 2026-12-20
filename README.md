@@ -118,6 +118,7 @@ python3 scripts/make_motion_contact_sheet.py data/motion-manifest-50.json \
     --out site/动态验收-50张.gif --cols 5 --cell-w 240 --cell-h 155 --no-text
 python3 scripts/build_site.py               # → site/index.html
 python3 scripts/eagle_import_50.py          # → Eagle 独立验收集合
+python3 scripts/build_review_report.py      # → site/review-round2.html（评审收敛报告）
 ```
 
 ## 六、目录
@@ -126,12 +127,62 @@ python3 scripts/eagle_import_50.py          # → Eagle 独立验收集合
 data/       关键词、50 主题、recipe/spec、各类验收归档
 charts/     50 张 PNG（retired/ 为归档旧版，不入库）
 motion/     50 张 GIF
-site/       单文件验收页、联系表、同步动态验收总览
+site/       单文件验收页、评审收敛报告、联系表、同步动态验收总览
 scripts/    全部生成与验收脚本
+reviews/    round1 单通道、round2 双通道、round2-third 裁决的 brief / 原文 / manifest / 收敛记录
 ```
 
-## 七、下一步没有做的事
+## 七、Round 2 评审：三通道收敛（2026-12-20，本轮只是评审）
 
-- 没有做生成式真运动（图生视频）。若要把主体部件真正动起来，应先跑 3 张不同构图小样再决定，
-  不建议直接对 50 张全量放量。
+Sera 反馈「画面不能只有一个小方块在动……运输通道就增强蓝色、轮盘就让它转动、
+机房就模拟机房运转」，要求 GPT + Kimi 审查「怎么完成动画分镜，每个动画 6 秒以内」。
+按 `external-review-protocol`：先送外部评审、拿到建议并汇报后再动手；两份结论打架时加第三通道裁决。
+
+**通道实况**（用 manifest 与 CLI 日志核实的实际模型，不猜）：
+
+| 通道 | 实际模型 | 耗时 | 字数 |
+|---|---|---|---|
+| 主审 1 | `gpt-6-astra`（`gpt-6.2-astra` 实测 FAIL 400） | 156.6s | 10531 |
+| 主审 2 | `kimi-code/k3.1-pro`（wire 记录 `k3.1-pro`） | 573.4s | 13491 |
+| 第三通道裁决 | `codex-auto-review`，日志确认未回落 | 132.7s | 13604 |
+
+第三通道是**单通道裁决**，`run.log` 明确写了 `NOT a converged review`，不能说成三通道独立收敛。
+
+**共识（7 项）**：根因是改像素/颜色状态而非**部件状态**；Q2① 局部线稿运动必须放宽到
+「预先声明的运动部件局部刚体运动」；推荐代码语义状态机、复用既有分镜/ROI 合成设施；
+不做 50 张全量图生视频；4 拍 × ≤6 秒、Camera 一律 Fixed、末拍冻结；
+放行节奏 3 张小样 → 8 种构图 8 张 → 才考虑 50 张全量；不做清单与两次否决路线一致。
+
+**一处实质分歧**：Q2②「语义 mask 内蓝色填充」——GPT 认为不必放宽，Kimi 与 Codex 裁决认为
+必须按图放宽（2:1）。分歧、代价、倾向写在 `reviews/round2/convergence.md`，**拍板前不动正式资产**。
+另有 3 组阈值口径打架（非纯改色 40% vs 80%、消融下降 25% / 80% / 90%、轮盘净转角
+30–90° / ≥45° / 360–540°），一并列出，未擅自统一。
+
+**Q4 分镜方案**采用 Kimi 版的真实资产绑定，3 例 × 4 拍、总长均 6.0s、5.4s 起终态冻结：
+
+| 构图类 | 资产 | 四拍动作链 | 需放宽 |
+|---|---|---|---|
+| 运输通道 · 三段横向链 | `01价差` | 双向源态 → 中央双门局部打开 → 既有蓝路按连通顺序传导 → 接收端提交 | B2 需① |
+| 轮盘 · 中心辐射 | `24赔率` | 天平释放 → 转子 0°→180° → 累计 450° 停在选择方向 → 当选行填实 | B1–B3 需①，B4 需② |
+| 机房 · 等距剖面 | `06AI吞电` | 进线通电 → 变压器端点+主母线 → 支路/状态条/既有风扇 → 全部带载冻结 | B3 需①② |
+
+**交付**：`site/review-round2.html`（单文件 41.8KB，中文优先 + ZH/EN + 日夜 + `?lang=&theme=`，
+以 6 秒 × 3 例 × 4 拍分镜时间轴、ROI 叠加框、收敛矩阵、阈值刻度、放行漏斗为主视觉）、
+`reviews/round2/convergence.md`、`reviews/round2{,-third}/` 三通道原文与 manifest、
+`scripts/build_review_report.py`。
+
+自检：HTML 标签无错配；`node --check` 通过；31 个 `data-i` 与 I18N 词条全覆盖；
+用 DOM stub 实跑 JS 双语言渲染，11 个区块均非空、无运行时错误。未做像素级截图核验。
+
+## 八、下一步没有做的事
+
+- **正式 50 张 GIF、`make_power_motion.py`、`site/index.html`、Eagle 集合 `MXU2JW85H9ZU6` 本轮一个字未改。**
+  没有生成 3 张语义小样：Q6 硬门槛要求先确认约束放宽范围，否则小样在旧约束下必然失败。
+- 拍板后的顺序：写 `data/semantic-specs.json` → 扩展 `compose_storyboard_beats.py` 算子 →
+  改 `verify_storyboard.py` 从解码 GIF 帧测状态 → 3 张小样 → 8 种构图 → 才制定 50 张部件清单。
+- 待修口径：`video_to_gif.py` 现为 91 帧 / 6.07s，需修到 ≤6.0s；`2688×1536` 是 7:4 不是 16:9，
+  应等比缩放补白，别拉伸把圆轮压成椭圆。
+- 没有上生成式真运动；三通道一致反对 50 张全量。若真要局部兜底，三通道给的预算上限分别是
+  GPT「2 张 × 3 次 = 6 次」、Kimi「3 张 × 4 候选 = 12 次，全项目 10 张 / 40 候选」、
+  Codex「3 + 5 张，单张最多 2 次生成」。
 - 没有直连 Twitter API；若之后需要真实推文词频，要另接数据源，不能拿本项目的代理词频冒充。
