@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "resolved",
   "reason": "Eagle 本地 API localhost:41595 连接被拒（ConnectionRefusedError）。Eagle 进程存在（lsappinfo 可见），但日志显示系统反复休眠/唤醒，api server 只在唤醒窗口 start、睡眠时 stop；caffeinate -i 后 15 秒窗口内 API 仍未监听。环境阻塞，不伪装成已导入。",
   "diagnosis": {
     "app": "/Applications/Eagle.app",
@@ -13,7 +13,15 @@
   "target_folder_name": "动态GIF · 具象仿生临摹（宏观×认知 · 20张）",
   "planned_items": 21,
   "planned_breakdown": "20 张全规格 GIF + 1 张零文字 5×4 同步动态总览",
-  "old_collections_kept": ["MXU2JW85H9ZU6", "MXV9FUQF99HA8"],
+  "old_collections_kept": [
+    "MXU2JW85H9ZU6",
+    "MXV9FUQF99HA8"
+  ],
   "how_to_finish": "让 Eagle 保持前台且系统不休眠后执行 python3 scripts/eagle_import_v3.py；脚本幂等地复用同名文件夹，回读校验 21/21，输出 data/eagle-v3-result.json",
-  "note": "预览页 site/index.html 与本地全规格 GIF 均已交付，Eagle 只是第二验收通道，不影响主交付。"
+  "note": "预览页 site/index.html 与本地全规格 GIF 均已交付，Eagle 只是第二验收通道，不影响主交付。",
+  "resolved_at": "2026-12-21 +0800",
+  "resolution": "Eagle 恢复前台后，用带断点续传 / API 恢复等待 / 孤儿项找回的 scripts/eagle_import_v3.py 分三段导入完成；21/21 回读通过，旧集合未删。文件名保留 pending 只为留档历史。",
+  "final_folder_id": "MXX78842FGS56",
+  "final_readback": 21,
+  "final_result": "data/eagle-v3-result.json"
 }

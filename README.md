@@ -290,12 +290,18 @@ luma 233–237 稳定、动作 0.0632 / 首尾 0.0699 / 9 分区，通过。旧�
 **轻量预览不等于降质交付**：全规格 20 张在 `motion-v2/batch20/gif/`，交付包
 `motion-v2/batch20/交付包.zip` 含 MP4 源片与验收 JSON。
 
-**Eagle 导入未执行（环境阻塞，如实记录）**：`scripts/eagle_import_v3.py` 已写好，
-目标集合「动态GIF · 具象仿生临摹（宏观×认知 · 20张）」，21 项（20 GIF + 1 总览）；
-但本机 Eagle 本地 API `localhost:41595` 连接被拒——日志显示系统反复休眠，
-`api server` 只在唤醒窗口 start、睡眠即 stop，`caffeinate -i` 后 15 秒窗口内仍未监听。
-见 `data/eagle-v3-pending.json`。**没有声称已导入**。Eagle 恢复前台后执行该脚本即可补上，
-脚本幂等复用同名文件夹并回读 21/21。旧集合 `MXU2JW85H9ZU6` / `MXV9FUQF99HA8` 均未删除。
+**Eagle 导入已完成，21/21 回读通过**：集合「动态GIF · 具象仿生临摹（宏观×认知 · 20张）」
+`MXX78842FGS56`，20 张全规格 GIF + 1 张零文字同步总览，完整归档在 `data/eagle-v3-result.json`。
+旧集合 `MXU2JW85H9ZU6` / `MXV9FUQF99HA8` 均未删除。
+
+途中遇到环境阻塞并如实处理：本机 Eagle 本地 API `localhost:41595` 因系统反复休眠而时断时续
+（日志里 `[app] start api server` / `stop api server` 交替），第一次导入 4 项后中断，
+第二次 9 项后中断，其中 C04 出现「已 add 但未 attach」的孤儿项。
+为此把 `scripts/eagle_import_v3.py` 升级为**断点续传 + API 恢复等待 + 孤儿项同名找回**，
+配合 `caffeinate -i` 分三段跑完；孤儿项 `MXX79GH740P6O` 被找回挂到集合，没有重复导入。
+`scripts/eagle_finalize_v3.py` 做最终回读并合并归档，`data/eagle-v3-pending.json`
+保留为诊断历史（status 已改 `resolved`）。
+Eagle 偏好 `alwaysPlayGIF=off` 未擅自修改，双击预览即可播放。
 
 **自检**：HTML 标签无错配、`node --check` 通过、20 个 `data-i` 与 42 条 ZH/EN 词条全覆盖、
 DOM stub 实跑双语言且筛选 10/10/20 正确、矩阵 20 行、热力格 20 单元、时间轴 5 段 7 刻度。
@@ -306,5 +312,6 @@ DOM stub 实跑双语言且筛选 10/10/20 正确、矩阵 20 行、热力格 20
 ```bash
 python3 scripts/build_batch20_plan.py        # 20 张规格与提示词
 python3 scripts/build_site_v3.py             # 覆盖 site/index.html
-python3 scripts/eagle_import_v3.py           # Eagle 恢复后补导入
+python3 scripts/eagle_import_v3.py           # Eagle 导入（断点续传，可重复运行）
+python3 scripts/eagle_finalize_v3.py         # 最终回读合并归档
 ```

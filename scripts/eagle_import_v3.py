@@ -17,12 +17,40 @@ RESULT = ROOT / "data" / "eagle-v3-result.json"
 OVERVIEW = ROOT / "site" / "动态验收-具象20张.gif"
 
 
-def req(method, path, payload=None):
+def api_ready():
+    try:
+        with urllib.request.urlopen(API + "/api/application/info", timeout=2) as resp:
+            return resp.status == 200
+    except Exception:
+        return False
+
+
+def wait_api(max_sec=120):
+    """Eagle 随系统休眠反复停 api server；等它回到监听窗口再继续。"""
+    for _ in range(max_sec):
+        if api_ready():
+            return True
+        time.sleep(1)
+    return False
+
+
+def req(method, path, payload=None, attempts=6):
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
-    r = urllib.request.Request(API + path, data=data,
-                               headers={"Content-Type": "application/json"}, method=method)
-    with urllib.request.urlopen(r, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    last = None
+    for k in range(attempts):
+        if not api_ready():
+            if not wait_api(120):
+                raise RuntimeError("Eagle 本地 API 120 秒内未恢复监听")
+        try:
+            r = urllib.request.Request(API + path, data=data,
+                                       headers={"Content-Type": "application/json"}, method=method)
+            with urllib.request.urlopen(r, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as e:
+            last = e
+            print(f"  api 中断，等待恢复后重试 {k+1}/{attempts}: {type(e).__name__}", flush=True)
+            wait_api(120)
+    raise RuntimeError(f"Eagle 本地 API 重试 {attempts} 次仍失败: {last}")
 
 
 def folder_list():
@@ -44,13 +72,37 @@ def ensure_folder():
 
 
 def attach(item_id, folder_id):
-    for _ in range(3):
-        req("POST", "/api/v2/item/update", {"id": item_id, "folders": [folder_id]})
-        time.sleep(0.35)
-        d = (req("GET", f"/api/item/info?id={item_id}").get("data") or {})
-        if folder_id in (d.get("folders") or []):
-            return True
+    try:
+        for _ in range(3):
+            req("POST", "/api/v2/item/update", {"id": item_id, "folders": [folder_id]})
+            time.sleep(0.35)
+            d = (req("GET", f"/api/item/info?id={item_id}").get("data") or {})
+            if folder_id in (d.get("folders") or []):
+                return True
+    except Exception as e:
+        print(f"  attach 暂失败（已 add，留待续传）: {type(e).__name__}", flush=True)
     return False
+
+
+_ORPHAN_INDEX = None
+
+
+def orphan_index():
+    """一次拉全库最近项建同名索引，避免每项重复请求。"""
+    global _ORPHAN_INDEX
+    if _ORPHAN_INDEX is None:
+        try:
+            d = req("GET", "/api/item/list?limit=1000").get("data", [])
+            got = d if isinstance(d, list) else d.get("items", d.get("list", []))
+            _ORPHAN_INDEX = {x.get("name"): x.get("id") for x in got}
+        except Exception:
+            _ORPHAN_INDEX = {}
+    return _ORPHAN_INDEX
+
+
+def find_orphan(name):
+    """已 add 但未 attach 的孤儿项：按同名在全库最近项中找回 item_id，避免重复导入。"""
+    return orphan_index().get(name)
 
 
 def collect():
@@ -73,8 +125,23 @@ def main():
         raise SystemExit(f"缺 {len(missing)} 个文件: {missing}")
     fid = ensure_folder()
     print(f"目标文件夹: {FOLDER_NAME} ({fid})")
-    results = []
+    # 断点续传：已在同一集合里的同名项跳过，多次运行可接续
+    d0 = req("GET", f"/api/item/list?limit=1000&folders={fid}").get("data", [])
+    got0 = d0 if isinstance(d0, list) else d0.get("items", d0.get("list", []))
+    existing = {x.get("name") for x in got0}
+    prior = json.loads(RESULT.read_text(encoding="utf-8")).get("items", []) if RESULT.exists() else []
+    results = [x for x in prior if x.get("ok")]
+    # 先补齐上次「add 成功但 attach 中断」的孤儿项
+    for x in prior:
+        if x.get("need_attach") and x.get("eagle_item_id"):
+            if attach(x["eagle_item_id"], fid):
+                x["ok"] = True; x["folder_ok"] = True; x.pop("need_attach", None)
+                existing.add(x.get("name"))
+    print(f"已存在 {len(existing)} 项，断点续传跳过", flush=True)
     for i, (p, name, iid, goal, one_line) in enumerate(files, 1):
+        if name in existing or any(x.get("name") == name and x.get("ok") for x in results):
+            print(f"[{i}/{len(files)}] = 已存在 {name}", flush=True)
+            continue
         if iid:
             note = f"{one_line}\n动作：{goal}"
         else:
@@ -85,6 +152,15 @@ def main():
                "风格锁来源：editorial-comic-style v2；验收：editorial-comic-motion 三层 + 90 帧全扫\n"
                "边界：本批 20 张非 50 张全量；旧集合 MXU2JW85H9ZU6 / MXV9FUQF99HA8 保留未删\n"
                f"来源：keyword-visual-factory · {p.name}")
+        orphan = find_orphan(name)
+        if orphan:
+            print(f"[{i}/{len(files)}] ~ 发现孤儿项，直接挂文件夹 {name} -> {orphan}", flush=True)
+            ok = attach(orphan, fid)
+            results.append({"file": p.name, "name": name, "eagle_item_id": orphan,
+                            "folder_ok": ok, "ok": ok, **({"need_attach": True} if not ok else {})})
+            if ok:
+                existing.add(name)
+            continue
         r = req("POST", "/api/v2/item/add",
                 {"path": str(p), "name": name, "tags": TAGS, "annotation": ann})
         if r.get("status") != "success":
@@ -94,8 +170,12 @@ def main():
         item_id = (r.get("data") or {}).get("id")
         ok = attach(item_id, fid)
         results.append({"file": p.name, "name": name, "eagle_item_id": item_id,
-                        "folder_ok": ok, "ok": ok})
+                        "folder_ok": ok, "ok": ok, **({"need_attach": True} if not ok else {})})
         print(f"[{i}/{len(files)}] {'v' if ok else 'x'} {name} -> {item_id}", flush=True)
+        RESULT.write_text(json.dumps({"library": lib["name"], "folder": FOLDER_NAME,
+                                      "folder_id": fid, "tags": TAGS,
+                                      "old_collections_kept": ["MXU2JW85H9ZU6", "MXV9FUQF99HA8"],
+                                      "items": results}, ensure_ascii=False, indent=2), encoding="utf-8")
         time.sleep(0.3)
     RESULT.write_text(json.dumps({"library": lib["name"], "folder": FOLDER_NAME,
                                   "folder_id": fid, "tags": TAGS,

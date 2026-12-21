@@ -1,0 +1,196 @@
+{
+  "library": "Sera 资源库",
+  "folder": "动态GIF · 具象仿生临摹（宏观×认知 · 20张）",
+  "folder_id": "MXX78842FGS56",
+  "tags": [
+    "具象仿生临摹",
+    "editorial comic",
+    "宏观场景",
+    "认知与AI",
+    "6秒单次",
+    "GIF",
+    "零文字图示"
+  ],
+  "old_collections_kept": [
+    "MXU2JW85H9ZU6",
+    "MXV9FUQF99HA8"
+  ],
+  "items": [
+    {
+      "file": "C01摊位递方块.gif",
+      "name": "C01 贩卖Token · 摊位递方块",
+      "eagle_item_id": "MXX79E2DIPUML",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C02串卡成链.gif",
+      "name": "C02 思维链 · 串卡成链",
+      "eagle_item_id": "MXX79EV94KO9R",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C03托腮空盒.gif",
+      "name": "C03 思考 · 托腮空盒",
+      "eagle_item_id": "MXX79FO3W37RG",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C04头颅抽屉.gif",
+      "name": "C04 大脑 · 头颅抽屉",
+      "eagle_item_id": "MXX79GH740P6O",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C05机械臂调钮.gif",
+      "name": "C05 智能 · 机械臂调钮",
+      "eagle_item_id": "MXX7B81GFP1F9",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C06长桌传递.gif",
+      "name": "C06 AI · 长桌传递",
+      "eagle_item_id": "MXX7B8UQSTLOU",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C07空白板路径.gif",
+      "name": "C07 推理 · 空白板路径",
+      "eagle_item_id": "MXX7B9NJJRVHS",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C08多层抽屉.gif",
+      "name": "C08 记忆 · 多层抽屉",
+      "eagle_item_id": "MXX7BAG7PR149",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C09模具取放.gif",
+      "name": "C09 训练迭代 · 模具取放",
+      "eagle_item_id": "MXX7BB953O6J1",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "C10分卡片.gif",
+      "name": "C10 智能体分工 · 分卡片",
+      "eagle_item_id": "MXX7BC2D71E4P",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "",
+      "name": "M01 东数西算 · 山谷调度台",
+      "eagle_item_id": "MXX788I7YQPV0",
+      "folder_ok": true,
+      "ok": true,
+      "source": "final readback"
+    },
+    {
+      "file": "",
+      "name": "M02 城市 · 街区嵌模块",
+      "eagle_item_id": "MXX789AZXYN62",
+      "folder_ok": true,
+      "ok": true,
+      "source": "final readback"
+    },
+    {
+      "file": "",
+      "name": "M03 山川 · 跨谷拉线",
+      "eagle_item_id": "MXX78A3GSI0VB",
+      "folder_ok": true,
+      "ok": true,
+      "source": "final readback"
+    },
+    {
+      "file": "",
+      "name": "M04 人类社会 · 配额窗口",
+      "eagle_item_id": "MXX78AVR65HI5",
+      "folder_ok": true,
+      "ok": true,
+      "source": "final readback"
+    },
+    {
+      "file": "M05窗对机房.gif",
+      "name": "M05 城市 · 窗对机房",
+      "eagle_item_id": "MXX79985A0M9U",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "M06分界换车.gif",
+      "name": "M06 东数西算 · 分界换车",
+      "eagle_item_id": "MXX79A117UYWW",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "M07吊装就位.gif",
+      "name": "M07 枢纽建设 · 吊装就位",
+      "eagle_item_id": "MXX79ATYB2IF5",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "M08叶轮巡检.gif",
+      "name": "M08 山地风电 · 叶轮巡检",
+      "eagle_item_id": "MXX79BN11D34U",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "M09管廊接口.gif",
+      "name": "M09 城市地下 · 管廊接口",
+      "eagle_item_id": "MXX79CG8FDHE2",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "M10沙盘落子.gif",
+      "name": "M10 跨区调度 · 沙盘落子",
+      "eagle_item_id": "MXX79D9HVV6KR",
+      "folder_ok": true,
+      "ok": true
+    },
+    {
+      "file": "动态验收-具象20张.gif",
+      "name": "动态验收总览 · 20 张具象动图同步播放",
+      "eagle_item_id": "MXX7BCV4STWP4",
+      "folder_ok": true,
+      "ok": true
+    }
+  ],
+  "readback_count": 21,
+  "readback_names": [
+    "C01 贩卖Token · 摊位递方块",
+    "C02 思维链 · 串卡成链",
+    "C03 思考 · 托腮空盒",
+    "C04 大脑 · 头颅抽屉",
+    "C05 智能 · 机械臂调钮",
+    "C06 AI · 长桌传递",
+    "C07 推理 · 空白板路径",
+    "C08 记忆 · 多层抽屉",
+    "C09 训练迭代 · 模具取放",
+    "C10 智能体分工 · 分卡片",
+    "M01 东数西算 · 山谷调度台",
+    "M02 城市 · 街区嵌模块",
+    "M03 山川 · 跨谷拉线",
+    "M04 人类社会 · 配额窗口",
+    "M05 城市 · 窗对机房",
+    "M06 东数西算 · 分界换车",
+    "M07 枢纽建设 · 吊装就位",
+    "M08 山地风电 · 叶轮巡检",
+    "M09 城市地下 · 管廊接口",
+    "M10 跨区调度 · 沙盘落子",
+    "动态验收总览 · 20 张具象动图同步播放"
+  ],
+  "status": "completed"
+}
