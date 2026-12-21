@@ -244,3 +244,67 @@ python3 scripts/make_wheel_rotation.py          # 24 代码局部刚体旋转帧
 python3 scripts/build_site_v2.py               # 覆盖 site/index.html
 python3 scripts/eagle_import_v2.py             # Eagle 替换集合
 ```
+
+## 十、v3 放量 20 张：宏观场景 × 认知与 AI（2026-12-21，预览再次直接替换）
+
+Sera 认可 v2 小样质量后要求继续：「可以是人类社会、城市、山川、东数西算之类的图片」，
+「再生成 10 张 AI、智能、贩卖 token、思维链、思考、大脑之类的图片」。
+本轮 **10 + 10 = 20 张**，风格锁 v2 原样复用（纯白 / 灰调墨线 / 单一橙红 `#D88060` /
+图内零文字 / 固定机位 / 6 秒单次），不重新发明风格，也不一次性上 50 张。
+
+**规格生成**：`scripts/build_batch20_plan.py` → `data/batch20-plan.json`，
+逐张声明 `one_line` / `view` / `accent` / `moving_part` / `fixed_structure` / `motion_goal`，
+以及完整 prompt 与压缩后的 motion_prompt。8 类视角轮转，每张都有「谁对什么做什么」的一句中文。
+
+| 组 | 10 张 |
+|---|---|
+| 宏观 / 人类社会·城市·山川·东数西算 | M01 山谷调度台、M02 街区嵌模块、M03 跨谷拉线、M04 配额窗口、M05 窗对机房、M06 分界换车、M07 吊装就位、M08 叶轮巡检、M09 管廊接口、M10 沙盘落子 |
+| 认知 / AI·智能·Token·思维链·思考·大脑 | C01 摊位递方块、C02 串卡成链、C03 托腮空盒、C04 头颅抽屉、C05 机械臂调钮、C06 长桌传递、C07 空白板路径、C08 多层抽屉、C09 模具取放、C10 分卡片 |
+
+**静态验收**：20 张 `charts-v2/batch20/`，白底 / 墨线 / 橙红单焦点机器指标
+（`data/batch20-static-check.json`）+ `site/batch20-联系表.png` 目视 + OCR 分诊；
+等比补白到 1536×864 作 VideoGen `first_frame`（源图 2688×1536 是 7:4，禁止拉伸）。
+
+**动效**：20 条 `VideoGen` 图生视频，逐条锁定动作、可动部件与锁死结构；
+3 条 `UPSTREAM_ERROR`（socket hang up）按状态机重试 1 次成功，未超过重试上限。
+`editorial-comic-motion/scripts/build_gifs.py` 归一到 **720×405 / 90 帧 / 15fps / 6.0s / 无 loop**，
+20/20 规格通过（`motion-v2/batch20/verification.json`）；四帧初筛 `qc-sheet-1/2.png`；
+90 帧全扫白底 / 橙红 / 亮度 / 逐帧跳变 / 首尾差 / 5×3 分区 / 末段冻结
+（`motion-v2/batch20/motion-diagnosis.json`）。
+
+**动作幅度**（`|帧−首帧|>18` 像素占比中位）：M06 `0.1677`、M07 `0.1214`、M09 `0.1215`、
+M01 `0.1113`、C04 `0.1059`、C07 `0.1173`、M03 `0.1036` 领先；
+基线是旧抽象通电层 `0.0229`。最弱的是 **C03 托腮空盒 `0.0082`**（只让盒盖开合），
+M08 / C10 `0.0284` 亦偏弱，如实标注，不冒充强动作。C04 头颅抽屉 `0.1059`、
+C07 空白板路径 `0.1173` 是认知组最实的两条。
+
+**一次失败与重做**：C08 第 1 版源片从 2.5s 起整体淡黑（6s luma=0），被
+`suspected black frame` 拦下；重做 1 次（prompt 追加 constant brightness / no fade to black）后
+luma 233–237 稳定、动作 0.0632 / 首尾 0.0699 / 9 分区，通过。旧源片本地保留，不冒充没出过错。
+
+**预览已替换**：`site/index.html` 覆盖为 22.26MB 单文件，内嵌 20 条轻量预览 GIF
+（400×225 / 60 帧 / 6.0s，由全规格版降采样）+ 20 张静态源帧 JPEG；
+中文优先 + ZH/EN + 日夜 + `?lang=&theme=`；可按「宏观 / 认知」筛选、点卡片切静态源帧与动作字段。
+主视觉之外还有动作幅度矩阵、5×3 分区热力格、6 秒时间轴、验收漏斗、边界 chips。
+`site/动态验收-具象20张.gif` 是零文字 5×4 同步动态总览（1200×560 / 90 帧 / 6.0s）。
+**轻量预览不等于降质交付**：全规格 20 张在 `motion-v2/batch20/gif/`，交付包
+`motion-v2/batch20/交付包.zip` 含 MP4 源片与验收 JSON。
+
+**Eagle 导入未执行（环境阻塞，如实记录）**：`scripts/eagle_import_v3.py` 已写好，
+目标集合「动态GIF · 具象仿生临摹（宏观×认知 · 20张）」，21 项（20 GIF + 1 总览）；
+但本机 Eagle 本地 API `localhost:41595` 连接被拒——日志显示系统反复休眠，
+`api server` 只在唤醒窗口 start、睡眠即 stop，`caffeinate -i` 后 15 秒窗口内仍未监听。
+见 `data/eagle-v3-pending.json`。**没有声称已导入**。Eagle 恢复前台后执行该脚本即可补上，
+脚本幂等复用同名文件夹并回读 21/21。旧集合 `MXU2JW85H9ZU6` / `MXV9FUQF99HA8` 均未删除。
+
+**自检**：HTML 标签无错配、`node --check` 通过、20 个 `data-i` 与 42 条 ZH/EN 词条全覆盖、
+DOM stub 实跑双语言且筛选 10/10/20 正确、矩阵 20 行、热力格 20 单元、时间轴 5 段 7 刻度。
+自检抓到并修掉一个真 bug：分组实际值是长字符串，筛选键最初写成简写，切组会把卡片清空。
+**未做像素级截图核验**。
+
+复现：
+```bash
+python3 scripts/build_batch20_plan.py        # 20 张规格与提示词
+python3 scripts/build_site_v3.py             # 覆盖 site/index.html
+python3 scripts/eagle_import_v3.py           # Eagle 恢复后补导入
+```

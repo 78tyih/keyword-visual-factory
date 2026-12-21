@@ -20,3 +20,11 @@ charts-v2/_preview_*.jpg
 
 # 交付 ZIP 本地保留（内含 MP4 源片），不重复入库
 motion-v2/*.zip
+
+# v3 生成中间产物与源片：本地保留，不入库
+charts-v2/batch20/
+motion-v2/batch20/source/
+motion-v2/batch20/preview/
+motion-v2/batch20/*.zip
+motion-v2/batch20/qc-sheet-*.png
+*.miora

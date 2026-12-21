@@ -1,0 +1,266 @@
+{
+  "items": [
+    {
+      "id": "M01",
+      "name": "山谷调度台",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7862,
+      "ink": 0.0516,
+      "accent": 0.00174,
+      "chart": "charts-v2/batch20/山谷调度台.png",
+      "frame": "charts-v2/batch20/frames/M01山谷调度台.png"
+    },
+    {
+      "id": "M02",
+      "name": "街区嵌模块",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8123,
+      "ink": 0.0278,
+      "accent": 0.00109,
+      "chart": "charts-v2/batch20/街区嵌模块.png",
+      "frame": "charts-v2/batch20/frames/M02街区嵌模块.png"
+    },
+    {
+      "id": "M03",
+      "name": "跨谷拉线",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8731,
+      "ink": 0.0295,
+      "accent": 0.00302,
+      "chart": "charts-v2/batch20/跨谷拉线.png",
+      "frame": "charts-v2/batch20/frames/M03跨谷拉线.png"
+    },
+    {
+      "id": "M04",
+      "name": "配额窗口",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7067,
+      "ink": 0.0709,
+      "accent": 0.01084,
+      "chart": "charts-v2/batch20/配额窗口.png",
+      "frame": "charts-v2/batch20/frames/M04配额窗口.png"
+    },
+    {
+      "id": "M05",
+      "name": "窗对机房",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7784,
+      "ink": 0.0391,
+      "accent": 0.01686,
+      "chart": "charts-v2/batch20/窗对机房.png",
+      "frame": "charts-v2/batch20/frames/M05窗对机房.png"
+    },
+    {
+      "id": "M06",
+      "name": "分界换车",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8857,
+      "ink": 0.0411,
+      "accent": 0.00208,
+      "chart": "charts-v2/batch20/分界换车.png",
+      "frame": "charts-v2/batch20/frames/M06分界换车.png"
+    },
+    {
+      "id": "M07",
+      "name": "吊装就位",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8136,
+      "ink": 0.0371,
+      "accent": 0.00134,
+      "chart": "charts-v2/batch20/吊装就位.png",
+      "frame": "charts-v2/batch20/frames/M07吊装就位.png"
+    },
+    {
+      "id": "M08",
+      "name": "叶轮巡检",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.9273,
+      "ink": 0.0159,
+      "accent": 0.00074,
+      "chart": "charts-v2/batch20/叶轮巡检.png",
+      "frame": "charts-v2/batch20/frames/M08叶轮巡检.png"
+    },
+    {
+      "id": "M09",
+      "name": "管廊接口",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7277,
+      "ink": 0.0597,
+      "accent": 0.00037,
+      "chart": "charts-v2/batch20/管廊接口.png",
+      "frame": "charts-v2/batch20/frames/M09管廊接口.png"
+    },
+    {
+      "id": "M10",
+      "name": "沙盘落子",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7579,
+      "ink": 0.0465,
+      "accent": 0.00176,
+      "chart": "charts-v2/batch20/沙盘落子.png",
+      "frame": "charts-v2/batch20/frames/M10沙盘落子.png"
+    },
+    {
+      "id": "C01",
+      "name": "摊位递方块",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8408,
+      "ink": 0.0443,
+      "accent": 0.00061,
+      "chart": "charts-v2/batch20/摊位递方块.png",
+      "frame": "charts-v2/batch20/frames/C01摊位递方块.png"
+    },
+    {
+      "id": "C02",
+      "name": "串卡成链",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8285,
+      "ink": 0.0224,
+      "accent": 0.00124,
+      "chart": "charts-v2/batch20/串卡成链.png",
+      "frame": "charts-v2/batch20/frames/C02串卡成链.png"
+    },
+    {
+      "id": "C03",
+      "name": "托腮空盒",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8986,
+      "ink": 0.0196,
+      "accent": 0.00062,
+      "chart": "charts-v2/batch20/托腮空盒.png",
+      "frame": "charts-v2/batch20/frames/C03托腮空盒.png"
+    },
+    {
+      "id": "C04",
+      "name": "头颅抽屉",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8757,
+      "ink": 0.0427,
+      "accent": 5e-05,
+      "chart": "charts-v2/batch20/头颅抽屉.png",
+      "frame": "charts-v2/batch20/frames/C04头颅抽屉.png"
+    },
+    {
+      "id": "C05",
+      "name": "机械臂调钮",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8029,
+      "ink": 0.0476,
+      "accent": 0.00036,
+      "chart": "charts-v2/batch20/机械臂调钮.png",
+      "frame": "charts-v2/batch20/frames/C05机械臂调钮.png"
+    },
+    {
+      "id": "C06",
+      "name": "长桌传递",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.822,
+      "ink": 0.0308,
+      "accent": 0.00284,
+      "chart": "charts-v2/batch20/长桌传递.png",
+      "frame": "charts-v2/batch20/frames/C06长桌传递.png"
+    },
+    {
+      "id": "C07",
+      "name": "空白板路径",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7977,
+      "ink": 0.0916,
+      "accent": 0.00021,
+      "chart": "charts-v2/batch20/空白板路径.png",
+      "frame": "charts-v2/batch20/frames/C07空白板路径.png"
+    },
+    {
+      "id": "C08",
+      "name": "多层抽屉",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.812,
+      "ink": 0.0456,
+      "accent": 0.002,
+      "chart": "charts-v2/batch20/多层抽屉.png",
+      "frame": "charts-v2/batch20/frames/C08多层抽屉.png"
+    },
+    {
+      "id": "C09",
+      "name": "模具取放",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8903,
+      "ink": 0.0246,
+      "accent": 0.00151,
+      "chart": "charts-v2/batch20/模具取放.png",
+      "frame": "charts-v2/batch20/frames/C09模具取放.png"
+    },
+    {
+      "id": "C10",
+      "name": "分卡片",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8408,
+      "ink": 0.0358,
+      "accent": 0.00085,
+      "chart": "charts-v2/batch20/分卡片.png",
+      "frame": "charts-v2/batch20/frames/C10分卡片.png"
+    }
+  ],
+  "missing": [],
+  "aspect_note": "原图 2688x1536 = 7:4；VideoGen first_frame 用等比缩放补白到 1536x864，禁止拉伸"
+}

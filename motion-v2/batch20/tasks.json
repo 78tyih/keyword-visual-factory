@@ -1,0 +1,162 @@
+[
+  {
+    "id": "M01",
+    "mp4": "M01山谷调度台.mp4",
+    "caption": "M01 东数西算 · 山谷调度台",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M02",
+    "mp4": "M02街区嵌模块.mp4",
+    "caption": "M02 城市 · 街区嵌模块",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M03",
+    "mp4": "M03跨谷拉线.mp4",
+    "caption": "M03 山川 · 跨谷拉线",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M04",
+    "mp4": "M04配额窗口.mp4",
+    "caption": "M04 人类社会 · 配额窗口",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M05",
+    "mp4": "M05窗对机房.mp4",
+    "caption": "M05 城市 · 窗对机房",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M06",
+    "mp4": "M06分界换车.mp4",
+    "caption": "M06 东数西算 · 分界换车",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M07",
+    "mp4": "M07吊装就位.mp4",
+    "caption": "M07 枢纽建设 · 吊装就位",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M08",
+    "mp4": "M08叶轮巡检.mp4",
+    "caption": "M08 山地风电 · 叶轮巡检",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M09",
+    "mp4": "M09管廊接口.mp4",
+    "caption": "M09 城市地下 · 管廊接口",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M10",
+    "mp4": "M10沙盘落子.mp4",
+    "caption": "M10 跨区调度 · 沙盘落子",
+    "group": "宏观 / 人类社会·城市·山川·东数西算",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C01",
+    "mp4": "C01摊位递方块.mp4",
+    "caption": "C01 贩卖Token · 摊位递方块",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C02",
+    "mp4": "C02串卡成链.mp4",
+    "caption": "C02 思维链 · 串卡成链",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C03",
+    "mp4": "C03托腮空盒.mp4",
+    "caption": "C03 思考 · 托腮空盒",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C04",
+    "mp4": "C04头颅抽屉.mp4",
+    "caption": "C04 大脑 · 头颅抽屉",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C05",
+    "mp4": "C05机械臂调钮.mp4",
+    "caption": "C05 智能 · 机械臂调钮",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C06",
+    "mp4": "C06长桌传递.mp4",
+    "caption": "C06 AI · 长桌传递",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C07",
+    "mp4": "C07空白板路径.mp4",
+    "caption": "C07 推理 · 空白板路径",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C08",
+    "mp4": "C08多层抽屉.mp4",
+    "caption": "C08 记忆 · 多层抽屉",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C09",
+    "mp4": "C09模具取放.mp4",
+    "caption": "C09 训练迭代 · 模具取放",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C10",
+    "mp4": "C10分卡片.mp4",
+    "caption": "C10 智能体分工 · 分卡片",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑",
+    "status": "pass",
+    "retries": 0
+  }
+]

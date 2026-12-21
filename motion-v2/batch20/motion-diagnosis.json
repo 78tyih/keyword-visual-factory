@@ -1,0 +1,226 @@
+{
+  "items": [
+    {
+      "id": "M01",
+      "luma_min": 229.8,
+      "white_min": 0.78,
+      "warm_max": 0.00182,
+      "jump": 1.54,
+      "changed_med": 0.1113,
+      "first_last": 0.1228,
+      "tail": 0.062406,
+      "cells": 13
+    },
+    {
+      "id": "M02",
+      "luma_min": 238.5,
+      "white_min": 0.82,
+      "warm_max": 0.00119,
+      "jump": 3.2,
+      "changed_med": 0.0493,
+      "first_last": 0.0552,
+      "tail": 0.00815,
+      "cells": 7
+    },
+    {
+      "id": "M03",
+      "luma_min": 240.7,
+      "white_min": 0.866,
+      "warm_max": 0.00555,
+      "jump": 3.65,
+      "changed_med": 0.1036,
+      "first_last": 0.1031,
+      "tail": 0.01,
+      "cells": 15
+    },
+    {
+      "id": "M04",
+      "luma_min": 225.0,
+      "white_min": 0.72,
+      "warm_max": 0.0102,
+      "jump": 5.23,
+      "changed_med": 0.0785,
+      "first_last": 0.2232,
+      "tail": 0.087814,
+      "cells": 14
+    },
+    {
+      "id": "M05",
+      "luma_min": 230.3,
+      "white_min": 0.777,
+      "warm_max": 0.01612,
+      "jump": 4.57,
+      "changed_med": 0.0429,
+      "first_last": 0.0458,
+      "tail": 0.012866,
+      "cells": 15
+    },
+    {
+      "id": "M06",
+      "luma_min": 242.4,
+      "white_min": 0.891,
+      "warm_max": 0.0021,
+      "jump": 8.33,
+      "changed_med": 0.1677,
+      "first_last": 0.1673,
+      "tail": 0.01489,
+      "cells": 10
+    },
+    {
+      "id": "M07",
+      "luma_min": 237.0,
+      "white_min": 0.82,
+      "warm_max": 0.00135,
+      "jump": 3.92,
+      "changed_med": 0.1214,
+      "first_last": 0.1202,
+      "tail": 0.014594,
+      "cells": 8
+    },
+    {
+      "id": "M08",
+      "luma_min": 247.9,
+      "white_min": 0.927,
+      "warm_max": 0.00077,
+      "jump": 1.28,
+      "changed_med": 0.0284,
+      "first_last": 0.0345,
+      "tail": 0.020469,
+      "cells": 9
+    },
+    {
+      "id": "M09",
+      "luma_min": 221.5,
+      "white_min": 0.709,
+      "warm_max": 0.00064,
+      "jump": 2.98,
+      "changed_med": 0.1215,
+      "first_last": 0.0951,
+      "tail": 0.036438,
+      "cells": 15
+    },
+    {
+      "id": "M10",
+      "luma_min": 228.4,
+      "white_min": 0.756,
+      "warm_max": 0.00193,
+      "jump": 2.81,
+      "changed_med": 0.0868,
+      "first_last": 0.0753,
+      "tail": 0.025329,
+      "cells": 12
+    },
+    {
+      "id": "C01",
+      "luma_min": 238.3,
+      "white_min": 0.848,
+      "warm_max": 0.00062,
+      "jump": 2.46,
+      "changed_med": 0.0561,
+      "first_last": 0.0376,
+      "tail": 0.013019,
+      "cells": 10
+    },
+    {
+      "id": "C02",
+      "luma_min": 238.8,
+      "white_min": 0.822,
+      "warm_max": 0.00117,
+      "jump": 2.07,
+      "changed_med": 0.0564,
+      "first_last": 0.0836,
+      "tail": 0.016381,
+      "cells": 13
+    },
+    {
+      "id": "C03",
+      "luma_min": 245.3,
+      "white_min": 0.9,
+      "warm_max": 0.00157,
+      "jump": 3.21,
+      "changed_med": 0.0082,
+      "first_last": 0.0104,
+      "tail": 0.004363,
+      "cells": 7
+    },
+    {
+      "id": "C04",
+      "luma_min": 240.5,
+      "white_min": 0.878,
+      "warm_max": 8e-05,
+      "jump": 3.3,
+      "changed_med": 0.1059,
+      "first_last": 0.1247,
+      "tail": 0.005491,
+      "cells": 9
+    },
+    {
+      "id": "C05",
+      "luma_min": 232.7,
+      "white_min": 0.808,
+      "warm_max": 0.00056,
+      "jump": 3.13,
+      "changed_med": 0.0432,
+      "first_last": 0.0455,
+      "tail": 0.009532,
+      "cells": 9
+    },
+    {
+      "id": "C06",
+      "luma_min": 238.0,
+      "white_min": 0.821,
+      "warm_max": 0.00274,
+      "jump": 2.78,
+      "changed_med": 0.0906,
+      "first_last": 0.0756,
+      "tail": 0.019082,
+      "cells": 12
+    },
+    {
+      "id": "C07",
+      "luma_min": 228.9,
+      "white_min": 0.806,
+      "warm_max": 0.00025,
+      "jump": 1.84,
+      "changed_med": 0.1173,
+      "first_last": 0.1454,
+      "tail": 0.005032,
+      "cells": 11
+    },
+    {
+      "id": "C08",
+      "luma_min": 233.3,
+      "white_min": 0.816,
+      "warm_max": 0.0021,
+      "jump": null,
+      "changed_med": 0.0632,
+      "first_last": 0.0699,
+      "tail": 0.018977,
+      "cells": 9,
+      "note": "重做版"
+    },
+    {
+      "id": "C09",
+      "luma_min": 243.4,
+      "white_min": 0.887,
+      "warm_max": 0.00223,
+      "jump": 4.2,
+      "changed_med": 0.0623,
+      "first_last": 0.0563,
+      "tail": 0.027985,
+      "cells": 8
+    },
+    {
+      "id": "C10",
+      "luma_min": 239.5,
+      "white_min": 0.847,
+      "warm_max": 0.00093,
+      "jump": 4.27,
+      "changed_med": 0.0284,
+      "first_last": 0.034,
+      "tail": 0.00273,
+      "cells": 11
+    }
+  ],
+  "note": "全部从解码后的 GIF 帧测；|frame-first|>18 占比；5x3 分区 >0.005 记为参与；末 21 帧逐帧差"
+}
