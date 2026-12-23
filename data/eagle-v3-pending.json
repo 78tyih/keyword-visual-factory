@@ -19,7 +19,7 @@
   ],
   "how_to_finish": "让 Eagle 保持前台且系统不休眠后执行 python3 scripts/eagle_import_v3.py；脚本幂等地复用同名文件夹，回读校验 21/21，输出 data/eagle-v3-result.json",
   "note": "预览页 site/index.html 与本地全规格 GIF 均已交付，Eagle 只是第二验收通道，不影响主交付。",
-  "resolved_at": "2026-12-21 +0800",
+  "resolved_at": "2026-12-23T21:26:44",
   "resolution": "Eagle 恢复前台后，用带断点续传 / API 恢复等待 / 孤儿项找回的 scripts/eagle_import_v3.py 分三段导入完成；21/21 回读通过，旧集合未删。文件名保留 pending 只为留档历史。",
   "final_folder_id": "MXX78842FGS56",
   "final_readback": 21,

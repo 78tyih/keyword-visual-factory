@@ -1,0 +1,22 @@
+{
+  "project": "keyword-visual-factory",
+  "manifest": "data/batch20-manifest.json",
+  "plan": "data/batch20-plan.json",
+  "diagnosis": "motion-v2/batch20/motion-diagnosis.json",
+  "verification": "motion-v2/batch20/verification.json",
+  "preview_dir": "motion-v2/batch20/preview",
+  "out_html": "site/index.html",
+  "groups": {
+    "M": "宏观 / 人类社会·城市·山川·东数西算",
+    "C": "认知 / AI·智能·Token·思维链·思考·大脑"
+  },
+  "eagle": {
+    "folder_name": "动态GIF · 具象仿生临摹（宏观×认知 · 20张）",
+    "folder_id": "MXX78842FGS56",
+    "overview": "site/动态验收-具象20张.gif",
+    "tags": ["具象仿生临摹", "editorial comic", "宏观场景", "认知与AI", "6秒单次", "GIF", "零文字图示"],
+    "result": "data/eagle-v3-result.json",
+    "pending": "data/eagle-v3-pending.json",
+    "old_collections_kept": ["MXU2JW85H9ZU6", "MXV9FUQF99HA8"]
+  }
+}

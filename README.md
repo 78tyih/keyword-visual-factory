@@ -315,3 +315,15 @@ python3 scripts/build_site_v3.py             # 覆盖 site/index.html
 python3 scripts/eagle_import_v3.py           # Eagle 导入（断点续传，可重复运行）
 python3 scripts/eagle_finalize_v3.py         # 最终回读合并归档
 ```
+
+## 十一、流程已固化为用户级 Skill（2026-12-23）
+
+`~/.workbuddy/skills/figurative-motion-factory/`（v1.0，128KB）：
+把「Eagle 找风格对照 → 逐张场景规格 → 生成式/代码分流 → 三层验收与幅度量化 →
+轻量预览直接替换 + Eagle 断点续传导入」固化成生产线，编排 `editorial-comic-style`、
+`editorial-comic-motion`、`concept-art-motion` 三个既有技能，不重造轮子。
+
+本项目写入 `data/factory-config.json` 与 Skill 的 config 驱动脚本对齐；
+`scripts/build_site.py`、`eagle_import.py`、`eagle_finalize.py`、`verify_motion_batch.py`
+均以真实项目数据做过影子测试（20 张预览渲染与现有 `site/index.html` 一致、
+Eagle 幂等回读 21/21、90 帧全扫数值一致）。`assets/flow.html` 是可打开的单文件流程图。
