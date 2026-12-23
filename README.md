@@ -387,3 +387,11 @@ python3 ~/.workbuddy/skills/figurative-motion-factory/scripts/verify_motion_batc
 python3 ~/.workbuddy/skills/figurative-motion-factory/scripts/build_site.py
 python3 ~/.workbuddy/skills/figurative-motion-factory/scripts/eagle_import.py
 ```
+
+**Eagle 实测抓到的一个真 bug**：Skill 的 `eagle_import.py` 总览 caption 硬编码，
+`find_orphan()` 按同名找回 v3 总览 `MXX7BCV4STWP4` 并挂到 v4 集合；
+`/api/v2/item/update` 的 `folders` 是**覆盖**而非追加，v3 集合反而丢了总览。
+回读 21/21 数字正常但内容是错的。已修：caption 改为 config `eagle.overview_caption`
+（每批不重名），误挂项按原 `folders` 还原（不删资产），v4 总览另建 `MY0DWS1WCL559`，
+v3 集合回读仍 21 项；`eagle_finalize.py` 也修了 pending 文件不存在时崩溃的问题。
+教训写进 Skill 的 `references/failure-catalog.md`：**回读数量通过 ≠ 回读内容正确**。
