@@ -327,3 +327,63 @@ python3 scripts/eagle_finalize_v3.py         # 最终回读合并归档
 `scripts/build_site.py`、`eagle_import.py`、`eagle_finalize.py`、`verify_motion_batch.py`
 均以真实项目数据做过影子测试（20 张预览渲染与现有 `site/index.html` 一致、
 Eagle 幂等回读 21/21、90 帧全扫数值一致）。`assets/flow.html` 是可打开的单文件流程图。
+
+## 十二、v4 新题材 20 张 · Skill 首次实测（2026-12-24）
+
+用户要求「继续生成…具象仿生临摹…继续落到 Eagle 当中，然后给我预览」。
+本轮**不开新风格、不上 50 张**：直接用上一节固化的 `figurative-motion-factory` v1.0 跑完整产线，
+把 20 张新题材全部落到 Eagle 独立集合，并**直接替换** `site/index.html`。
+
+**规格生成**：`data/v4-topics.json` → Skill `scripts/build_scene_plan.py` → `data/v4-plan.json`。
+prompt 179–189 words、motion_prompt 89–102 words，与 Skill 字段契约一致。
+10 张宏观 M11–M20（码头吊装、山间闸刀、天台接线、阵列擦板、跨江铺缆、叉车入库、
+长廊巡车、高原立杆、配电转轮、两端换卡），10 张认知 C11–C20
+（颅内阶梯、岔路选线、天平称块、叠卡成塔、索引抽格、挡板遮幅、大小容器、
+三端递交、卡片归盒、抬手指向）。逐张声明 `moving_part` / `fixed_structure` / `motion_goal`，
+动作都是「谁对什么做什么」的现实逻辑，不是粒子扫描线。
+
+**静态验收**：`charts-v2/v4/` 20 张，白底 0.737–0.904、橙红单焦点、零文字
+（`data/v4-static-check.json`）；`site/v4-联系表.png` 目视无雷同；首帧等比补白到 16:9。
+
+**动效规格的一次实测偏差**：VideoGen 未显式给 `duration` 时，18/20 条只返回 **5.04s**
+（另 2 条 6.04s）。不重新生成、不拉伸、不补帧，改用 `tpad=stop_mode=clone`
+把末帧克隆 1.038s 到 6.083s，等效「末段冻结 ≥0.9s」，再 `-t 6` 裁齐；
+逐条留痕在 `data/v4-source-normalization.json`。全批 20/20 亮度 223–241 稳定，无淡黑。
+`editorial-comic-motion/scripts/build_gifs.py` 编码 20/20 规格通过
+（720×405 / 90 帧 / 15fps / 6.0s / 无 loop 扩展）。脚本在最后生成 QC 联系表时
+被沙箱 25 分钟上限打断，已单独补齐规格报告与四帧初筛，未改动已通过的 GIF。
+
+**90 帧全扫**（`motion-v2/v4/motion-diagnosis.json`）：最强 M11 码头吊装 `0.2029`
+（旧抽象通电层基线 `0.0229` 的 8.9 倍）、C16 挡板遮幅 `0.1481`、M16 叉车入库 `0.1474`；
+M13 `0.1227`、M17 `0.1217`、C17 `0.1088`、C13 `0.1061` 次之。
+5×3 分区 M11 / M17 达 15/15，说明是整幅画面在运转，不是一个方块在动。
+
+**两次弱动作重做**：C11 `0.0102`、C18 `0.0151` 低于弱阈值 0.03，各重做 1 次并写死位移。
+C18 从 `0.0151 → 0.0566`（3.7 倍）通过；C11 头颅轮廓内小人位移有物理上限，
+重做后 `0.0131` 仍是唯一弱动作，**如实标注，不冒充强动作**（`data/v4-redo.json`）。
+所有聚合交付物都在重做之后重建。
+
+**预览已直接替换**：`site/index.html` 为 33.2MB 单文件，内嵌 20 条轻量预览 GIF
+（400×225 / 60 帧 / 10fps / 6.0s）+ 20 张静态源帧 JPEG；
+中文优先 + ZH/EN + 日夜 + `?lang=&theme=`，可按 M/C 组筛选、点卡片切静态源帧与动作字段；
+动作幅度矩阵、5×3 热力格、6 秒时间轴、验收漏斗、边界 chips 全部按 v4 口径重写。
+`site/动态验收-具象v4-20张.gif` 是零文字 5×4 同步动态总览（1200×560 / 90 帧 / 6.0s）。
+全规格 GIF 在 `motion-v2/v4/gif/` 与 Eagle，`motion-v2/v4/交付包.zip` 51 项 / 167.6MB。
+轻量预览 ≠ 降质交付。
+
+**Eagle**：新集合「动态GIF · 具象仿生临摹（v4 新题材 · 20张）」，
+20 张全规格 GIF + 1 张零文字同步总览，导入与最终回读归档在 `data/eagle-v4-result.json`。
+旧集合 `MXU2JW85H9ZU6` / `MXV9FUQF99HA8` / `MXX78842FGS56` 三个全部原样保留，未删除。
+
+复现（全部 config 驱动，项目根执行）：
+```bash
+python3 ~/.workbuddy/skills/figurative-motion-factory/scripts/build_scene_plan.py \
+  --topics data/v4-topics.json --out data/v4-plan.json \
+  --charts-dir charts-v2/v4 --frames-dir charts-v2/v4/frames --gif-dir motion-v2/v4/gif
+python3 ~/.workbuddy/skills/editorial-comic-motion/scripts/build_gifs.py \
+  --dir motion-v2/v4/source6 --manifest motion-v2/v4/tasks.json --out motion-v2/v4/交付包.zip
+python3 ~/.workbuddy/skills/figurative-motion-factory/scripts/verify_motion_batch.py \
+  --manifest data/v4-manifest.json --out motion-v2/v4/motion-diagnosis.json --spec motion-v2/v4/verification.json
+python3 ~/.workbuddy/skills/figurative-motion-factory/scripts/build_site.py
+python3 ~/.workbuddy/skills/figurative-motion-factory/scripts/eagle_import.py
+```

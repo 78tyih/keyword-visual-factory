@@ -1,0 +1,326 @@
+{
+  "items": [
+    {
+      "id": "M11",
+      "name": "码头吊装",
+      "topic": "Token出海",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7464,
+      "ink": 0.0533,
+      "accent": 0.00085,
+      "chart": "charts-v2/v4/M11码头吊装.png",
+      "frame": "charts-v2/v4/frames/M11码头吊装.png",
+      "gif": "motion-v2/v4/gif/M11码头吊装.gif"
+    },
+    {
+      "id": "M12",
+      "name": "山间闸刀",
+      "topic": "绿电",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7709,
+      "ink": 0.0351,
+      "accent": 0.00033,
+      "chart": "charts-v2/v4/M12山间闸刀.png",
+      "frame": "charts-v2/v4/frames/M12山间闸刀.png",
+      "gif": "motion-v2/v4/gif/M12山间闸刀.gif"
+    },
+    {
+      "id": "M13",
+      "name": "天台接线",
+      "topic": "城市算力",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7734,
+      "ink": 0.0611,
+      "accent": 0.00048,
+      "chart": "charts-v2/v4/M13天台接线.png",
+      "frame": "charts-v2/v4/frames/M13天台接线.png",
+      "gif": "motion-v2/v4/gif/M13天台接线.gif"
+    },
+    {
+      "id": "M14",
+      "name": "阵列擦板",
+      "topic": "西部光伏",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8081,
+      "ink": 0.0396,
+      "accent": 0.0013,
+      "chart": "charts-v2/v4/M14阵列擦板.png",
+      "frame": "charts-v2/v4/frames/M14阵列擦板.png",
+      "gif": "motion-v2/v4/gif/M14阵列擦板.gif"
+    },
+    {
+      "id": "M15",
+      "name": "跨江铺缆",
+      "topic": "东数西算",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8467,
+      "ink": 0.0288,
+      "accent": 0.00123,
+      "chart": "charts-v2/v4/M15跨江铺缆.png",
+      "frame": "charts-v2/v4/frames/M15跨江铺缆.png",
+      "gif": "motion-v2/v4/gif/M15跨江铺缆.gif"
+    },
+    {
+      "id": "M16",
+      "name": "叉车入库",
+      "topic": "硬件交割",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7818,
+      "ink": 0.061,
+      "accent": 0.0004,
+      "chart": "charts-v2/v4/M16叉车入库.png",
+      "frame": "charts-v2/v4/frames/M16叉车入库.png",
+      "gif": "motion-v2/v4/gif/M16叉车入库.gif"
+    },
+    {
+      "id": "M17",
+      "name": "长廊巡车",
+      "topic": "机房值守",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7367,
+      "ink": 0.0365,
+      "accent": 0.00081,
+      "chart": "charts-v2/v4/M17长廊巡车.png",
+      "frame": "charts-v2/v4/frames/M17长廊巡车.png",
+      "gif": "motion-v2/v4/gif/M17长廊巡车.gif"
+    },
+    {
+      "id": "M18",
+      "name": "高原立杆",
+      "topic": "枢纽建设",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.7969,
+      "ink": 0.0462,
+      "accent": 0.00233,
+      "chart": "charts-v2/v4/M18高原立杆.png",
+      "frame": "charts-v2/v4/frames/M18高原立杆.png",
+      "gif": "motion-v2/v4/gif/M18高原立杆.gif"
+    },
+    {
+      "id": "M19",
+      "name": "配电转轮",
+      "topic": "城市地下",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8325,
+      "ink": 0.0287,
+      "accent": 0.00029,
+      "chart": "charts-v2/v4/M19配电转轮.png",
+      "frame": "charts-v2/v4/frames/M19配电转轮.png",
+      "gif": "motion-v2/v4/gif/M19配电转轮.gif"
+    },
+    {
+      "id": "M20",
+      "name": "两端换卡",
+      "topic": "跨区调度",
+      "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8771,
+      "ink": 0.0286,
+      "accent": 0.00117,
+      "chart": "charts-v2/v4/M20两端换卡.png",
+      "frame": "charts-v2/v4/frames/M20两端换卡.png",
+      "gif": "motion-v2/v4/gif/M20两端换卡.gif"
+    },
+    {
+      "id": "C11",
+      "name": "颅内阶梯",
+      "topic": "大脑",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.904,
+      "ink": 0.0238,
+      "accent": 0.0005,
+      "chart": "charts-v2/v4/C11颅内阶梯.png",
+      "frame": "charts-v2/v4/frames/C11颅内阶梯.png",
+      "gif": "motion-v2/v4/gif/C11颅内阶梯.gif"
+    },
+    {
+      "id": "C12",
+      "name": "岔路选线",
+      "topic": "思维链",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8465,
+      "ink": 0.0718,
+      "accent": 5e-05,
+      "chart": "charts-v2/v4/C12岔路选线.png",
+      "frame": "charts-v2/v4/frames/C12岔路选线.png",
+      "gif": "motion-v2/v4/gif/C12岔路选线.gif"
+    },
+    {
+      "id": "C13",
+      "name": "天平称块",
+      "topic": "贩卖Token",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8377,
+      "ink": 0.0518,
+      "accent": 0.00369,
+      "chart": "charts-v2/v4/C13天平称块.png",
+      "frame": "charts-v2/v4/frames/C13天平称块.png",
+      "gif": "motion-v2/v4/gif/C13天平称块.gif"
+    },
+    {
+      "id": "C14",
+      "name": "叠卡成塔",
+      "topic": "推理",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8131,
+      "ink": 0.0387,
+      "accent": 0.00024,
+      "chart": "charts-v2/v4/C14叠卡成塔.png",
+      "frame": "charts-v2/v4/frames/C14叠卡成塔.png",
+      "gif": "motion-v2/v4/gif/C14叠卡成塔.gif"
+    },
+    {
+      "id": "C15",
+      "name": "索引抽格",
+      "topic": "记忆",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8325,
+      "ink": 0.0495,
+      "accent": 0.00422,
+      "chart": "charts-v2/v4/C15索引抽格.png",
+      "frame": "charts-v2/v4/frames/C15索引抽格.png",
+      "gif": "motion-v2/v4/gif/C15索引抽格.gif"
+    },
+    {
+      "id": "C16",
+      "name": "挡板遮幅",
+      "topic": "注意力",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8133,
+      "ink": 0.0646,
+      "accent": 0.00607,
+      "chart": "charts-v2/v4/C16挡板遮幅.png",
+      "frame": "charts-v2/v4/frames/C16挡板遮幅.png",
+      "gif": "motion-v2/v4/gif/C16挡板遮幅.gif"
+    },
+    {
+      "id": "C17",
+      "name": "大小容器",
+      "topic": "蒸馏",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8511,
+      "ink": 0.055,
+      "accent": 0.00184,
+      "chart": "charts-v2/v4/C17大小容器.png",
+      "frame": "charts-v2/v4/frames/C17大小容器.png",
+      "gif": "motion-v2/v4/gif/C17大小容器.gif"
+    },
+    {
+      "id": "C18",
+      "name": "三端递交",
+      "topic": "智能体分工",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.863,
+      "ink": 0.0308,
+      "accent": 0.00148,
+      "chart": "charts-v2/v4/C18三端递交.png",
+      "frame": "charts-v2/v4/frames/C18三端递交.png",
+      "gif": "motion-v2/v4/gif/C18三端递交.gif"
+    },
+    {
+      "id": "C19",
+      "name": "卡片归盒",
+      "topic": "反馈回路",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8579,
+      "ink": 0.0224,
+      "accent": 0.00069,
+      "chart": "charts-v2/v4/C19卡片归盒.png",
+      "frame": "charts-v2/v4/frames/C19卡片归盒.png",
+      "gif": "motion-v2/v4/gif/C19卡片归盒.gif"
+    },
+    {
+      "id": "C20",
+      "name": "抬手指向",
+      "topic": "思考",
+      "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+      "size": [
+        2688,
+        1536
+      ],
+      "white": 0.8511,
+      "ink": 0.0342,
+      "accent": 0.00035,
+      "chart": "charts-v2/v4/C20抬手指向.png",
+      "frame": "charts-v2/v4/frames/C20抬手指向.png",
+      "gif": "motion-v2/v4/gif/C20抬手指向.gif"
+    }
+  ],
+  "missing": [],
+  "aspect_note": "原图 2688x1536 = 7:4；VideoGen first_frame 等比缩放补白到 1536x864，禁止拉伸"
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "file": "C11颅内阶梯动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C12岔路选线动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C13天平称块动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C14叠卡成塔动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C15索引抽格动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C16挡板遮幅动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C17大小容器动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C18三端递交动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C19卡片归盒动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "C20抬手指向动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M11码头吊装动图.mp4",
+    "src_sec": 6.042,
+    "mode": "as-is",
+    "out_sec": 6.042
+  },
+  {
+    "file": "M12山间闸刀动图.mp4",
+    "src_sec": 6.042,
+    "mode": "as-is",
+    "out_sec": 6.042
+  },
+  {
+    "file": "M13天台接线动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M14阵列擦板动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M15跨江铺缆动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M16叉车入库动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M17长廊巡车动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M18高原立杆动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M19配电转轮动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  },
+  {
+    "file": "M20两端换卡动图.mp4",
+    "src_sec": 5.042,
+    "mode": "tail-frame-clone",
+    "added_sec": 1.038,
+    "out_sec": 6.083
+  }
+]

@@ -1,22 +1,86 @@
 {
-  "project": "keyword-visual-factory",
-  "manifest": "data/batch20-manifest.json",
-  "plan": "data/batch20-plan.json",
-  "diagnosis": "motion-v2/batch20/motion-diagnosis.json",
-  "verification": "motion-v2/batch20/verification.json",
-  "preview_dir": "motion-v2/batch20/preview",
+  "project": "keyword-visual-factory (v4)",
+  "manifest": "data/v4-manifest.json",
+  "plan": "data/v4-plan.json",
+  "diagnosis": "motion-v2/v4/motion-diagnosis.json",
+  "verification": "motion-v2/v4/verification.json",
+  "preview_dir": "motion-v2/v4/preview",
   "out_html": "site/index.html",
   "groups": {
-    "M": "宏观 / 人类社会·城市·山川·东数西算",
-    "C": "认知 / AI·智能·Token·思维链·思考·大脑"
+    "M": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "C": "认知 / AI·智能·Token·思维链·思考·大脑（v4）"
   },
   "eagle": {
-    "folder_name": "动态GIF · 具象仿生临摹（宏观×认知 · 20张）",
-    "folder_id": "MXX78842FGS56",
-    "overview": "site/动态验收-具象20张.gif",
-    "tags": ["具象仿生临摹", "editorial comic", "宏观场景", "认知与AI", "6秒单次", "GIF", "零文字图示"],
-    "result": "data/eagle-v3-result.json",
-    "pending": "data/eagle-v3-pending.json",
-    "old_collections_kept": ["MXU2JW85H9ZU6", "MXV9FUQF99HA8"]
+    "folder_name": "动态GIF · 具象仿生临摹（v4 新题材 · 20张）",
+    "folder_id": "MY0DVUCK1XL6W",
+    "overview": "site/动态验收-具象v4-20张.gif",
+    "tags": [
+      "具象仿生临摹",
+      "v4",
+      "editorial comic",
+      "宏观场景",
+      "认知与AI",
+      "6秒单次",
+      "GIF",
+      "零文字图示"
+    ],
+    "result": "data/eagle-v4-result.json",
+    "pending": "data/eagle-v4-pending.json",
+    "old_collections_kept": [
+      "MXU2JW85H9ZU6",
+      "MXV9FUQF99HA8",
+      "MXX78842FGS56"
+    ],
+    "overview_caption": "动态验收总览 · v4 20 张具象动图同步播放"
+  },
+  "i18n_overrides": {
+    "s5h": {
+      "zh": "规格、四帧初筛、90 帧全扫三层；C11 / C18 弱动作各重做 1 次，C18 幅度 0.0151→0.0566，C11 仍偏弱如实标注",
+      "en": "Three layers: spec, four-frame screening, 90-frame full scan; C11 / C18 weak motions each redone once, C18 0.0151→0.0566, C11 still weak and labeled"
+    },
+    "f1": {
+      "zh": "{n} 张静态图：白底 / 墨线 / 橙红单焦点 / 零文字机器验收 + 联系表目视 + OCR 分诊",
+      "en": "{n} stills: white / ink / single accent / zero text — machine check + contact-sheet review + OCR triage"
+    },
+    "f2": {
+      "zh": "{n} 条 6 秒图生视频：逐条声明动作、可动部件与锁死结构；18 条服务默认 5.04s，用末帧克隆补到 6.08s（等效末段冻结），无拉伸无补帧",
+      "en": "{n} six-second image-to-video clips with per-clip action, moving parts and locked structure; 18 came back 5.04s by default, padded to 6.08s by cloning the last frame (equivalent terminal hold), no stretch, no interpolation"
+    },
+    "f3": {
+      "zh": "{pass}/{n} GIF 规格通过：720×405 / 90 帧 / 6.0s / 无 loop 扩展",
+      "en": "{pass}/{n} GIF spec passed: 720×405 / 90 frames / 6.0s / no loop extension"
+    },
+    "f4": {
+      "zh": "90 帧全扫：白底、橙红、亮度、逐帧跳变峰值、首尾差、5×3 分区、末段冻结",
+      "en": "90-frame full scan: white, accent, luma, frame-jump peak, first-last difference, 5×3 cells, terminal hold"
+    },
+    "f5": {
+      "zh": "C18 幅度 0.0151→0.0566（3.7 倍）；C11 头颅轮廓内小人位移上限，重做后 0.0131 仍为唯一弱动作",
+      "en": "C18 amplitude 0.0151→0.0566 (3.7x); C11 tiny figure inside a head outline has an intrinsic limit, still the only weak clip at 0.0131 after one redo"
+    },
+    "b1": {
+      "zh": "v3 的 20 张、3 张小样、旧 50 张高频词 PNG/GIF 与旧预览页均未删除；归档在本地 archive/v1/、charts/、motion-v2/batch20/，不入库。",
+      "en": "Prior v3 20 clips, 3 samples, old 50 keyword PNG/GIFs and old previews are not deleted; archived locally under archive/v1/, charts/, motion-v2/batch20/, outside the repo."
+    },
+    "b2": {
+      "zh": "Eagle 新集合独立导入；旧集合 MXU2JW85H9ZU6、MXV9FUQF99HA8 与 MXX78842FGS56 原样保留。",
+      "en": "New assets go to a separate Eagle collection; MXU2JW85H9ZU6, MXV9FUQF99HA8 and MXX78842FGS56 are kept untouched."
+    },
+    "b3": {
+      "zh": "轻量预览为 400×225 / 10fps，全规格 GIF 在 motion-v2/v4/gif/ 与 Eagle；单文件体积可控不等于降质交付。",
+      "en": "The embedded preview is 400×225 / 10fps; full-spec GIFs live in motion-v2/v4/gif/ and Eagle. Compressed preview ≠ downgraded deliverable."
+    },
+    "b4": {
+      "zh": "C11 颅内阶梯动作幅度最弱（0.0131），重做 1 次后仍为弱动作；M14 0.0485、M20 0.0687 亦偏弱，如实标注不冒充强动作。",
+      "en": "C11 is the weakest (0.0131) even after one redo; M14 0.0485 and M20 0.0687 are also mild — labeled honestly, not claimed as strong motion."
+    },
+    "b5": {
+      "zh": "源片 1280×720 / 5.04s 或 6.04s；18 条末帧克隆补到 6.08s 后 -t 6 裁齐，禁止拉伸。",
+      "en": "Sources are 1280×720 / 5.04s or 6.04s; 18 were padded to 6.08s by cloning the last frame then trimmed with -t 6, never stretched."
+    },
+    "footer": {
+      "zh": "keyword-visual-factory · v4 具象仿生临摹 20 张 · 规格见 data/v4-plan.json，验收见 motion-v2/v4/verification.json 与 motion-v2/v4/motion-diagnosis.json",
+      "en": "keyword-visual-factory · v4 20 figurative clips · spec in data/v4-plan.json, checks in motion-v2/v4/verification.json and motion-v2/v4/motion-diagnosis.json"
+    }
   }
 }

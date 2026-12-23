@@ -1,0 +1,162 @@
+[
+  {
+    "id": "M11",
+    "mp4": "M11码头吊装动图.mp4",
+    "caption": "M11 Token出海 · 码头吊装",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M12",
+    "mp4": "M12山间闸刀动图.mp4",
+    "caption": "M12 绿电 · 山间闸刀",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M13",
+    "mp4": "M13天台接线动图.mp4",
+    "caption": "M13 城市算力 · 天台接线",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M14",
+    "mp4": "M14阵列擦板动图.mp4",
+    "caption": "M14 西部光伏 · 阵列擦板",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M15",
+    "mp4": "M15跨江铺缆动图.mp4",
+    "caption": "M15 东数西算 · 跨江铺缆",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M16",
+    "mp4": "M16叉车入库动图.mp4",
+    "caption": "M16 硬件交割 · 叉车入库",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M17",
+    "mp4": "M17长廊巡车动图.mp4",
+    "caption": "M17 机房值守 · 长廊巡车",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M18",
+    "mp4": "M18高原立杆动图.mp4",
+    "caption": "M18 枢纽建设 · 高原立杆",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M19",
+    "mp4": "M19配电转轮动图.mp4",
+    "caption": "M19 城市地下 · 配电转轮",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "M20",
+    "mp4": "M20两端换卡动图.mp4",
+    "caption": "M20 跨区调度 · 两端换卡",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C11",
+    "mp4": "C11颅内阶梯重做.mp4",
+    "caption": "C11 大脑 · 颅内阶梯",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 1
+  },
+  {
+    "id": "C12",
+    "mp4": "C12岔路选线动图.mp4",
+    "caption": "C12 思维链 · 岔路选线",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C13",
+    "mp4": "C13天平称块动图.mp4",
+    "caption": "C13 贩卖Token · 天平称块",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C14",
+    "mp4": "C14叠卡成塔动图.mp4",
+    "caption": "C14 推理 · 叠卡成塔",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C15",
+    "mp4": "C15索引抽格动图.mp4",
+    "caption": "C15 记忆 · 索引抽格",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C16",
+    "mp4": "C16挡板遮幅动图.mp4",
+    "caption": "C16 注意力 · 挡板遮幅",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C17",
+    "mp4": "C17大小容器动图.mp4",
+    "caption": "C17 蒸馏 · 大小容器",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C18",
+    "mp4": "C18三端递交重做.mp4",
+    "caption": "C18 智能体分工 · 三端递交",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 1
+  },
+  {
+    "id": "C19",
+    "mp4": "C19卡片归盒动图.mp4",
+    "caption": "C19 反馈回路 · 卡片归盒",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  },
+  {
+    "id": "C20",
+    "mp4": "C20抬手指向动图.mp4",
+    "caption": "C20 思考 · 抬手指向",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "status": "pass",
+    "retries": 0
+  }
+]

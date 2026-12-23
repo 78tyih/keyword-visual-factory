@@ -1,0 +1,222 @@
+[
+  {
+    "id": "M11",
+    "out": "motion-v2/v4/gif/M11码头吊装.gif",
+    "caption": "M11 Token出海 · 码头吊装",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "码头吊装",
+    "topic": "Token出海",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M11码头吊装.png",
+    "frame": "charts-v2/v4/frames/M11码头吊装.png"
+  },
+  {
+    "id": "M12",
+    "out": "motion-v2/v4/gif/M12山间闸刀.gif",
+    "caption": "M12 绿电 · 山间闸刀",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "山间闸刀",
+    "topic": "绿电",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M12山间闸刀.png",
+    "frame": "charts-v2/v4/frames/M12山间闸刀.png"
+  },
+  {
+    "id": "M13",
+    "out": "motion-v2/v4/gif/M13天台接线.gif",
+    "caption": "M13 城市算力 · 天台接线",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "天台接线",
+    "topic": "城市算力",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M13天台接线.png",
+    "frame": "charts-v2/v4/frames/M13天台接线.png"
+  },
+  {
+    "id": "M14",
+    "out": "motion-v2/v4/gif/M14阵列擦板.gif",
+    "caption": "M14 西部光伏 · 阵列擦板",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "阵列擦板",
+    "topic": "西部光伏",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M14阵列擦板.png",
+    "frame": "charts-v2/v4/frames/M14阵列擦板.png"
+  },
+  {
+    "id": "M15",
+    "out": "motion-v2/v4/gif/M15跨江铺缆.gif",
+    "caption": "M15 东数西算 · 跨江铺缆",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "跨江铺缆",
+    "topic": "东数西算",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M15跨江铺缆.png",
+    "frame": "charts-v2/v4/frames/M15跨江铺缆.png"
+  },
+  {
+    "id": "M16",
+    "out": "motion-v2/v4/gif/M16叉车入库.gif",
+    "caption": "M16 硬件交割 · 叉车入库",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "叉车入库",
+    "topic": "硬件交割",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M16叉车入库.png",
+    "frame": "charts-v2/v4/frames/M16叉车入库.png"
+  },
+  {
+    "id": "M17",
+    "out": "motion-v2/v4/gif/M17长廊巡车.gif",
+    "caption": "M17 机房值守 · 长廊巡车",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "长廊巡车",
+    "topic": "机房值守",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M17长廊巡车.png",
+    "frame": "charts-v2/v4/frames/M17长廊巡车.png"
+  },
+  {
+    "id": "M18",
+    "out": "motion-v2/v4/gif/M18高原立杆.gif",
+    "caption": "M18 枢纽建设 · 高原立杆",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "高原立杆",
+    "topic": "枢纽建设",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M18高原立杆.png",
+    "frame": "charts-v2/v4/frames/M18高原立杆.png"
+  },
+  {
+    "id": "M19",
+    "out": "motion-v2/v4/gif/M19配电转轮.gif",
+    "caption": "M19 城市地下 · 配电转轮",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "配电转轮",
+    "topic": "城市地下",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M19配电转轮.png",
+    "frame": "charts-v2/v4/frames/M19配电转轮.png"
+  },
+  {
+    "id": "M20",
+    "out": "motion-v2/v4/gif/M20两端换卡.gif",
+    "caption": "M20 跨区调度 · 两端换卡",
+    "group": "宏观 / 人类社会·城市·山川·东数西算（v4）",
+    "name": "两端换卡",
+    "topic": "跨区调度",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/M20两端换卡.png",
+    "frame": "charts-v2/v4/frames/M20两端换卡.png"
+  },
+  {
+    "id": "C11",
+    "out": "motion-v2/v4/gif/C11颅内阶梯.gif",
+    "caption": "C11 大脑 · 颅内阶梯",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "颅内阶梯",
+    "topic": "大脑",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C11颅内阶梯.png",
+    "frame": "charts-v2/v4/frames/C11颅内阶梯.png"
+  },
+  {
+    "id": "C12",
+    "out": "motion-v2/v4/gif/C12岔路选线.gif",
+    "caption": "C12 思维链 · 岔路选线",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "岔路选线",
+    "topic": "思维链",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C12岔路选线.png",
+    "frame": "charts-v2/v4/frames/C12岔路选线.png"
+  },
+  {
+    "id": "C13",
+    "out": "motion-v2/v4/gif/C13天平称块.gif",
+    "caption": "C13 贩卖Token · 天平称块",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "天平称块",
+    "topic": "贩卖Token",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C13天平称块.png",
+    "frame": "charts-v2/v4/frames/C13天平称块.png"
+  },
+  {
+    "id": "C14",
+    "out": "motion-v2/v4/gif/C14叠卡成塔.gif",
+    "caption": "C14 推理 · 叠卡成塔",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "叠卡成塔",
+    "topic": "推理",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C14叠卡成塔.png",
+    "frame": "charts-v2/v4/frames/C14叠卡成塔.png"
+  },
+  {
+    "id": "C15",
+    "out": "motion-v2/v4/gif/C15索引抽格.gif",
+    "caption": "C15 记忆 · 索引抽格",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "索引抽格",
+    "topic": "记忆",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C15索引抽格.png",
+    "frame": "charts-v2/v4/frames/C15索引抽格.png"
+  },
+  {
+    "id": "C16",
+    "out": "motion-v2/v4/gif/C16挡板遮幅.gif",
+    "caption": "C16 注意力 · 挡板遮幅",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "挡板遮幅",
+    "topic": "注意力",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C16挡板遮幅.png",
+    "frame": "charts-v2/v4/frames/C16挡板遮幅.png"
+  },
+  {
+    "id": "C17",
+    "out": "motion-v2/v4/gif/C17大小容器.gif",
+    "caption": "C17 蒸馏 · 大小容器",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "大小容器",
+    "topic": "蒸馏",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C17大小容器.png",
+    "frame": "charts-v2/v4/frames/C17大小容器.png"
+  },
+  {
+    "id": "C18",
+    "out": "motion-v2/v4/gif/C18三端递交.gif",
+    "caption": "C18 智能体分工 · 三端递交",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "三端递交",
+    "topic": "智能体分工",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C18三端递交.png",
+    "frame": "charts-v2/v4/frames/C18三端递交.png"
+  },
+  {
+    "id": "C19",
+    "out": "motion-v2/v4/gif/C19卡片归盒.gif",
+    "caption": "C19 反馈回路 · 卡片归盒",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "卡片归盒",
+    "topic": "反馈回路",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C19卡片归盒.png",
+    "frame": "charts-v2/v4/frames/C19卡片归盒.png"
+  },
+  {
+    "id": "C20",
+    "out": "motion-v2/v4/gif/C20抬手指向.gif",
+    "caption": "C20 思考 · 抬手指向",
+    "group": "认知 / AI·智能·Token·思维链·思考·大脑（v4）",
+    "name": "抬手指向",
+    "topic": "思考",
+    "engine": "generative-true-motion",
+    "src": "charts-v2/v4/C20抬手指向.png",
+    "frame": "charts-v2/v4/frames/C20抬手指向.png"
+  }
+]

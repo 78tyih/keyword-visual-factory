@@ -28,3 +28,11 @@ motion-v2/batch20/preview/
 motion-v2/batch20/*.zip
 motion-v2/batch20/qc-sheet-*.png
 *.miora
+
+# v4 生成中间产物与源片：本地保留，不入库
+motion-v2/v4/source/
+motion-v2/v4/source6/
+motion-v2/v4/preview/
+motion-v2/v4/_failed/
+motion-v2/v4/*.zip
+motion-v2/v4/qc-sheet-*.png
